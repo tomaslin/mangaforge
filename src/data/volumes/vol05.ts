@@ -279,6 +279,8 @@ export const VOL_05_PAGES = buildVolumePages(5, [
       maxBladesInFrame: 1,
     },
     charactersPresent: ['han_jiu', 'minor_cast'],
+    referenceImage: '/src/assets/images/vol05_p14_the_quiet_threat_1796178042095.jpg',
+    spreadLabel: 'Vol. 05 · Plate 14',
     panels: [
       {
         panelNumber: 1,

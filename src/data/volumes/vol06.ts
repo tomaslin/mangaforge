@@ -10,6 +10,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_memorial_district',
     layout: 'splash',
     charactersPresent: ['han_jiu_young'],
+    referenceImage: '/src/assets/images/vol06_p01_young_lieutenant_1796175741209.jpg',
+    spreadLabel: 'Vol. 06 · Plate 1',
     narration: ['Twenty-five years earlier. Before the fat, before the flask, before the seven cups.'],
     panels: [
       {
@@ -45,6 +47,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
       maxBladesInFrame: 7,
     },
     charactersPresent: ['han_jiu_young'],
+    referenceImage: '/src/assets/images/vol06_p02_seven_blade_drills_1796175764986.jpg',
+    spreadLabel: 'Vol. 06 · Plate 2',
     panels: [
       {
         panelNumber: 1,
@@ -63,6 +67,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_memorial_district',
     layout: 'grid-4',
     charactersPresent: ['han_jiu_young', 'captain_mei'],
+    referenceImage: '/src/assets/images/vol06_p03_meis_challenge_1796175764986.jpg',
+    spreadLabel: 'Vol. 06 · Plate 3',
     panels: [
       {
         panelNumber: 1,
@@ -84,6 +90,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_memorial_district',
     layout: 'grid-5',
     charactersPresent: ['han_jiu_young', 'general_lu', 'captain_mei', 'old_fang', 'little_yu', 'sister_qian', 'chen', 'wei'],
+    referenceImage: '/src/assets/images/vol06_p04_the_unit_table_1796175741209.jpg',
+    spreadLabel: 'Vol. 06 · Plate 4',
     panels: [
       {
         panelNumber: 1,
@@ -102,6 +110,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_memorial_district',
     layout: 'grid-3',
     charactersPresent: ['han_jiu_young', 'xiao_bai', 'sister_qian'],
+    referenceImage: '/src/assets/images/vol06_p05_the_prototype_fox_1796175962110.jpg',
+    spreadLabel: 'Vol. 06 · Plate 5',
     panels: [
       {
         panelNumber: 1,
@@ -120,6 +130,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_memorial_district',
     layout: 'grid-3',
     charactersPresent: ['general_lu', 'han_jiu_young', 'captain_mei'],
+    referenceImage: '/src/assets/images/vol06_p06_mission_briefing_1796175962110.jpg',
+    spreadLabel: 'Vol. 06 · Plate 6',
     panels: [
       {
         panelNumber: 1,
@@ -138,6 +150,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_jade_capital',
     layout: 'cinematic-3',
     charactersPresent: ['han_jiu_young', 'general_lu', 'captain_mei', 'old_fang', 'little_yu', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol06_p07_departure_1796175962110.jpg',
+    spreadLabel: 'Vol. 06 · Plate 7',
     panels: [
       {
         panelNumber: 1,
@@ -156,6 +170,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'splash',
     charactersPresent: ['han_jiu_young', 'general_lu'],
+    referenceImage: '/src/assets/images/vol06_p08_the_northern_frontier_1796175911403.jpg',
+    spreadLabel: 'Vol. 06 · Plate 8',
     narration: ['The air smelled like ozone and old iron.'],
     panels: [
       {
@@ -176,6 +192,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'grid-3',
     charactersPresent: ['han_jiu_young', 'general_lu', 'captain_mei', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol06_p09_the_geometric_threshold_1796176089890.jpg',
+    spreadLabel: 'Vol. 06 · Plate 9',
     panels: [
       {
         panelNumber: 1,
@@ -194,6 +212,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'grid-4',
     charactersPresent: ['han_jiu_young', 'sister_qian', 'wei'],
+    referenceImage: '/src/assets/images/vol06_p10_stretched_space_1796176120898.jpg',
+    spreadLabel: 'Vol. 06 · Plate 10',
     panels: [
       {
         panelNumber: 1,
@@ -212,6 +232,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'grid-3',
     charactersPresent: ['little_yu', 'han_jiu_young'],
+    referenceImage: '/src/assets/images/vol06_p11_echoes_before_words_1796176155392.jpg',
+    spreadLabel: 'Vol. 06 · Plate 11',
     panels: [
       {
         panelNumber: 1,
@@ -230,6 +252,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'grid-3',
     charactersPresent: ['dark_qi_master', 'han_jiu_young'],
+    referenceImage: '/src/assets/images/vol06_p12_first_contact_1796176089890.jpg',
+    spreadLabel: 'Vol. 06 · Plate 12',
     darkQiMasterForm: 'silhouette',
     panels: [
       {
@@ -249,6 +273,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'grid-3',
     charactersPresent: ['sister_qian', 'han_jiu_young'],
+    referenceImage: '/src/assets/images/vol06_p13_neurological_interference_1796176343041.jpg',
+    spreadLabel: 'Vol. 06 · Plate 13',
     panels: [
       {
         panelNumber: 1,
@@ -267,6 +293,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'cinematic-3',
     charactersPresent: ['chen', 'han_jiu_young', 'general_lu'],
+    referenceImage: '/src/assets/images/vol06_p14_the_first_loss_1796176269339.jpg',
+    spreadLabel: 'Vol. 06 · Plate 14',
     panels: [
       {
         panelNumber: 1,
@@ -285,6 +313,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'grid-3',
     charactersPresent: ['dark_qi_master', 'general_lu', 'han_jiu_young'],
+    referenceImage: '/src/assets/images/vol06_p15_the_black_robed_figure_1796176269339.jpg',
+    spreadLabel: 'Vol. 06 · Plate 15',
     darkQiMasterForm: 'restrained',
     panels: [
       {
@@ -304,6 +334,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'grid-4',
     charactersPresent: ['dark_qi_master', 'wei', 'general_lu'],
+    referenceImage: '/src/assets/images/vol06_p16_stillness_strikes_1796176307880.jpg',
+    spreadLabel: 'Vol. 06 · Plate 16',
     darkQiMasterForm: 'restrained',
     panels: [
       {
@@ -330,6 +362,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
       maxBladesInFrame: 5,
     },
     charactersPresent: ['general_lu', 'captain_mei', 'han_jiu_young', 'dark_qi_master'],
+    referenceImage: '/src/assets/images/vol06_p17_coordinated_assault_1796176540460.jpg',
+    spreadLabel: 'Vol. 06 · Plate 17',
     darkQiMasterForm: 'restrained',
     panels: [
       {
@@ -349,6 +383,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'grid-3',
     charactersPresent: ['captain_mei', 'dark_qi_master'],
+    referenceImage: '/src/assets/images/vol06_p18_captain_mei_cuts_silk_1796176540460.jpg',
+    spreadLabel: 'Vol. 06 · Plate 18',
     darkQiMasterForm: 'restrained',
     panels: [
       {
@@ -368,6 +404,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'cinematic-3',
     charactersPresent: ['dark_qi_master', 'han_jiu_young', 'captain_mei'],
+    referenceImage: '/src/assets/images/vol06_p19_fractured_geometry_1796176540460.jpg',
+    spreadLabel: 'Vol. 06 · Plate 19',
     darkQiMasterForm: 'restrained',
     panels: [
       {
@@ -388,6 +426,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'grid-4',
     charactersPresent: ['old_fang', 'little_yu'],
+    referenceImage: '/src/assets/images/vol06_p20_old_fang_falls_1796176540460.jpg',
+    spreadLabel: 'Vol. 06 · Plate 20',
     panels: [
       {
         panelNumber: 1,
@@ -406,6 +446,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'grid-3',
     charactersPresent: ['little_yu', 'han_jiu_young'],
+    referenceImage: '/src/assets/images/vol06_p21_little_yu_lost_1796176752411.jpg',
+    spreadLabel: 'Vol. 06 · Plate 21',
     panels: [
       {
         panelNumber: 1,
@@ -424,6 +466,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'grid-3',
     charactersPresent: ['sister_qian', 'han_jiu_young'],
+    referenceImage: '/src/assets/images/vol06_p22_sister_qian_stabilizes_1796178042095.jpg',
+    spreadLabel: 'Vol. 06 · Plate 22',
     panels: [
       {
         panelNumber: 1,
@@ -442,6 +486,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'grid-3',
     charactersPresent: ['general_lu', 'captain_mei', 'wei', 'han_jiu_young', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol06_p23_the_final_circle_1796176719449.jpg',
+    spreadLabel: 'Vol. 06 · Plate 23',
     panels: [
       {
         panelNumber: 1,
@@ -460,6 +506,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'grid-4',
     charactersPresent: ['general_lu', 'wei', 'han_jiu_young', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol06_p24_the_sacrifice_1796176690400.jpg',
+    spreadLabel: 'Vol. 06 · Plate 24',
     panels: [
       {
         panelNumber: 1,
@@ -515,6 +563,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'cinematic-3',
     charactersPresent: ['han_jiu_young', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol06_p26_the_damaged_heart_1796176959630.jpg',
+    spreadLabel: 'Vol. 06 · Plate 26',
     panels: [
       {
         panelNumber: 1,
@@ -533,6 +583,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     locationId: 'loc_ninth_campaign',
     layout: 'grid-3',
     charactersPresent: ['han_jiu_young', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol06_p27_out_into_the_snow_1796176857405.jpg',
+    spreadLabel: 'Vol. 06 · Plate 27',
     panels: [
       {
         panelNumber: 1,
@@ -552,6 +604,8 @@ export const VOL_06_PAGES = buildVolumePages(6, [
     layout: 'cinematic-3',
     charactersPresent: ['han_jiu', 'xiao_bai'],
     narration: ['Twenty-five winters later, the snow had melted. The wound had not.'],
+    referenceImage: '/src/assets/images/vol06_p28_waking_twenty_five_years_later_1796176959630.jpg',
+    spreadLabel: 'Vol. 06 · Plate 28',
     panels: [
       {
         panelNumber: 1,

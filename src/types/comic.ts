@@ -265,5 +265,6 @@ export interface GeneratedPageRecord {
   imageUrl: string;
   createdAt: string;
   attempts: number;
+  provider?: 'mflux' | 'gemini';
   visionGate: VisionGateResult | null;
 }

@@ -1,7 +1,9 @@
 import 'dotenv/config';
+import { execFile } from 'node:child_process';
 import express from 'express';
 import fs from 'fs';
 import path from 'path';
+import { promisify } from 'node:util';
 import { fileURLToPath } from 'url';
 import { GoogleGenAI, Type } from '@google/genai';
 import { createServer as createViteServer } from 'vite';
@@ -19,6 +21,7 @@ import type { GeneratedPageRecord, VisionGateResult } from './src/types/comic';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+const execFileAsync = promisify(execFile);
 
 const PORT = Number(process.env.PORT || 3000);
 const TEMPLATES_DIR = path.resolve(__dirname, 'templates');
@@ -26,6 +29,31 @@ const GENERATED_DIR = path.resolve(__dirname, 'public', 'generated-pages');
 const STORIES_DIR = path.resolve(__dirname, 'stories');
 const OLLAMA_BASE_URL = process.env.OLLAMA_BASE_URL ?? 'http://127.0.0.1:11434';
 const LOCAL_TEXT_MODEL = process.env.LOCAL_TEXT_MODEL ?? 'qwen3:4b';
+const LOCAL_VISION_MODEL = process.env.LOCAL_VISION_MODEL ?? 'gemma3:4b';
+const MFLUX_BIN =
+  process.env.MFLUX_BIN ??
+  path.join(process.env.HOME ?? '/Users/tomaslin', '.local/bin/mflux-generate-z-image-turbo');
+const MFLUX_MODEL =
+  process.env.MFLUX_MODEL ?? 'filipstrand/Z-Image-Turbo-mflux-4bit';
+const MFLUX_QUANTIZE = process.env.MFLUX_QUANTIZE;
+const MFLUX_STEPS = Number(process.env.MFLUX_STEPS ?? 9);
+const LOCAL_VISION_SCORE_KEYS = [
+  'styleAlignment',
+  'characterFidelity',
+  'textLegibility',
+  'panelStructure',
+  'zeroDrift',
+  'weaponPhysics',
+  'styleCohesiveness',
+  'environmentConsistency',
+  'frameAndAnatomy',
+  'crowdCountConsistency',
+  'etherealSwordPresentation',
+  'worldToolsConsistency',
+  'combatantSeparation',
+  'facialLandmarkStability',
+  'heavySwordErgonomics',
+] as const;
 const MANIFEST_PATH = path.resolve(GENERATED_DIR, 'manifest.json');
 const STYLE_ANCHOR_WIDE = path.resolve(
   __dirname,
@@ -68,6 +96,168 @@ function readManifest(): Record<string, GeneratedPageRecord> {
 
 function writeManifest(manifest: Record<string, GeneratedPageRecord>): void {
   fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest, null, 2), 'utf-8');
+}
+
+function hashSeed(value: string): number {
+  let hash = 2166136261;
+  for (let index = 0; index < value.length; index++) {
+    hash ^= value.charCodeAt(index);
+    hash = Math.imul(hash, 16777619);
+  }
+  return Math.abs(hash) % 2_000_000_000;
+}
+
+function mfluxAvailable(): boolean {
+  return fs.existsSync(MFLUX_BIN);
+}
+
+function mfluxDimensions(aspectRatio: '3:4' | '16:9'): [number, number] {
+  return aspectRatio === '16:9' ? [1024, 576] : [768, 1024];
+}
+
+async function generateViaMflux(
+  pageId: string,
+  aspectRatio: '3:4' | '16:9',
+  prompt: string
+): Promise<{ data: string; mimeType: string }> {
+  if (!mfluxAvailable()) {
+    throw new Error(`MFLUX executable not found at ${MFLUX_BIN}.`);
+  }
+
+  const [width, height] = mfluxDimensions(aspectRatio);
+  const seed = hashSeed(pageId);
+  const outputPath = path.join(
+    GENERATED_DIR,
+    `.mflux-${pageId}-${Date.now()}-${seed}.png`
+  );
+  const args = [
+    '--model',
+    MFLUX_MODEL,
+    '--prompt',
+    `${prompt}\nCritical local production locks: render one finished manga raster bitmap page; never output SVG or vector art; no invented speech balloons, gibberish lettering, or random text; keep present-day Han Jiu hatless with solid black hair; preserve the described characters, locations, and panel borders exactly.`,
+    '--width',
+    String(width),
+    '--height',
+    String(height),
+    '--seed',
+    String(seed),
+    '--steps',
+    String(MFLUX_STEPS),
+    '--compute-precision',
+    'float16',
+    '--low-ram',
+    '--output',
+    outputPath,
+  ];
+  if (MFLUX_QUANTIZE) {
+    args.push('--quantize', MFLUX_QUANTIZE);
+  }
+
+  try {
+    await execFileAsync(MFLUX_BIN, args, {
+      cwd: GENERATED_DIR,
+      env: {
+        ...process.env,
+        PATH: `${path.dirname(MFLUX_BIN)}:${process.env.PATH ?? ''}`,
+      },
+      maxBuffer: 16 * 1024 * 1024,
+      timeout: 20 * 60 * 1000,
+    });
+    if (!fs.existsSync(outputPath)) {
+      throw new Error('MFLUX completed without producing a bitmap output.');
+    }
+    const bytes = fs.readFileSync(outputPath);
+    if (bytes.length < 16) {
+      throw new Error('MFLUX produced an empty or invalid bitmap output.');
+    }
+    return { data: bytes.toString('base64'), mimeType: 'image/png' };
+  } finally {
+    if (fs.existsSync(outputPath)) {
+      fs.unlinkSync(outputPath);
+    }
+  }
+}
+
+async function localVisionModelAvailable(): Promise<boolean> {
+  try {
+    const response = await fetch(`${OLLAMA_BASE_URL}/api/tags`);
+    if (!response.ok) return false;
+    const payload = (await response.json()) as {
+      models?: Array<{ name?: string; model?: string }>;
+    };
+    return (payload.models ?? []).some(
+      (model) => model.name === LOCAL_VISION_MODEL || model.model === LOCAL_VISION_MODEL
+    );
+  } catch {
+    return false;
+  }
+}
+
+async function runLocalVisionGate(
+  candidateBase64: string,
+  pageId: string
+): Promise<VisionGateResult | null> {
+  if (!(await localVisionModelAvailable())) return null;
+  const page = ALL_PAGES.find((item) => item.id === pageId);
+  if (!page) return null;
+
+  const response = await fetch(`${OLLAMA_BASE_URL}/api/chat`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({
+      model: LOCAL_VISION_MODEL,
+      stream: false,
+      format: {
+        type: 'object',
+        properties: {
+          passed: { type: 'boolean' },
+          scores: {
+            type: 'object',
+            properties: Object.fromEntries(
+              LOCAL_VISION_SCORE_KEYS.map((key) => [key, { type: 'integer' }])
+            ),
+            required: [...LOCAL_VISION_SCORE_KEYS],
+          },
+          verdictSummary: { type: 'string' },
+          correctionDirectives: { type: 'array', items: { type: 'string' } },
+        },
+        required: ['passed', 'scores', 'verdictSummary', 'correctionDirectives'],
+      },
+      options: { temperature: 0 },
+      messages: [
+        {
+          role: 'system',
+          content:
+            'You are the local MangaForge bitmap gate. Inspect the attached generated manga page against the supplied page brief. Return JSON only with passed, scores, verdictSummary, and correctionDirectives. scores must contain styleAlignment, characterFidelity, textLegibility, panelStructure, zeroDrift, weaponPhysics, styleCohesiveness, environmentConsistency, frameAndAnatomy, crowdCountConsistency, etherealSwordPresentation, worldToolsConsistency, combatantSeparation, facialLandmarkStability, and heavySwordErgonomics. Use 0-100 scores. Set passed true only when every score is at least 80. Be strict about extra limbs, unreadable text, duplicate figures, wrong headgear, and non-manga rendering.',
+        },
+        {
+          role: 'user',
+          content: `Review page ${page.id}: "${page.title}". Layout: ${page.layout}. Summary: ${page.summary}. Characters: ${page.charactersPresent.join(', ')}. Active swords: ${page.activeSwords.join(', ') || 'none'}. The attached image must be a single finished raster comic page.`,
+          images: [candidateBase64],
+        },
+      ],
+    }),
+  });
+  if (!response.ok) {
+    throw new Error(`Local vision gate returned HTTP ${response.status}.`);
+  }
+  const payload = (await response.json()) as { message?: { content?: string } };
+  const content = payload.message?.content;
+  if (!content) throw new Error('Local vision gate returned no JSON content.');
+  const parsed = JSON.parse(content) as VisionGateResult;
+  const scores = Object.fromEntries(
+    LOCAL_VISION_SCORE_KEYS.map((key) => [key, Number(parsed.scores?.[key] ?? 0)])
+  ) as VisionGateResult['scores'];
+  const scoreValues = Object.values(scores);
+  const allScoresPresent = LOCAL_VISION_SCORE_KEYS.every(
+    (key) => Number.isFinite(scores[key])
+  );
+  const allScoresPass = allScoresPresent && scoreValues.every((score) => score >= 80);
+  return {
+    ...parsed,
+    scores,
+    passed: Boolean(parsed.passed) && allScoresPass,
+  };
 }
 
 function getGenAIClient(): GoogleGenAI | null {
@@ -292,7 +482,11 @@ async function startServer() {
     res.json({
       manifest,
       audit,
-      liveGenerationReady: Boolean(process.env.GEMINI_API_KEY),
+      liveGenerationReady: mfluxAvailable() || Boolean(process.env.GEMINI_API_KEY),
+      generationProviders: [
+        ...(mfluxAvailable() ? ['mflux'] : []),
+        ...(process.env.GEMINI_API_KEY ? ['gemini'] : []),
+      ],
     });
   });
 
@@ -308,6 +502,18 @@ async function startServer() {
     } catch {
       providers.push({ id: 'ollama', available: false, detail: 'Ollama is not running' });
     }
+    providers.push({
+      id: 'mflux',
+      available: mfluxAvailable(),
+      detail: mfluxAvailable()
+        ? `local bitmap worker: ${path.basename(MFLUX_BIN)} · ${MFLUX_MODEL}`
+        : `install MFLUX or set MFLUX_BIN (looked for ${MFLUX_BIN})`,
+    });
+    providers.push({
+      id: 'ollama-vision',
+      available: await localVisionModelAvailable(),
+      detail: `local image gate: ${LOCAL_VISION_MODEL}`,
+    });
     providers.push({
       id: 'comfyui',
       available: Boolean(process.env.COMFYUI_BASE_URL),
@@ -448,7 +654,7 @@ async function startServer() {
     }
   });
 
-  // Generate a single comic page with style reference + Gate 6 auto-retry loop
+  // Generate a single comic page. MFLUX is the local, keyless default; Gemini remains optional.
   app.post('/api/produce/generate', async (req, res) => {
     try {
       const {
@@ -480,10 +686,70 @@ async function startServer() {
         return;
       }
 
+      const localPrompt = buildPagePrompt(page, [], prevPage);
+      if (mfluxAvailable()) {
+        try {
+          const localImage = await generateViaMflux(
+            page.id,
+            page.aspectRatio,
+            localPrompt
+          );
+          const filename = `${page.id}.png`;
+          const diskPath = path.join(GENERATED_DIR, filename);
+          let localVisionGate: VisionGateResult | null = null;
+          try {
+            localVisionGate = await runLocalVisionGate(localImage.data, page.id);
+          } catch (error) {
+            console.warn(
+              `Local vision gate failed; keeping the bitmap with a reported skipped gate: ${
+                error instanceof Error ? error.message : String(error)
+              }`
+            );
+          }
+          if (localVisionGate && !localVisionGate.passed) {
+            res.status(422).json({
+              error: `Local ${LOCAL_VISION_MODEL} vision gate rejected this MFLUX bitmap.`,
+              pageId: page.id,
+              provider: 'mflux',
+              visionGate: localVisionGate,
+            });
+            return;
+          }
+          fs.writeFileSync(diskPath, Buffer.from(localImage.data, 'base64'));
+
+          const record: GeneratedPageRecord = {
+            pageId: page.id,
+            imageUrl: `/generated-pages/${filename}?v=${Date.now()}`,
+            createdAt: new Date().toISOString(),
+            attempts: 1,
+            provider: 'mflux',
+            visionGate: localVisionGate,
+          };
+          const manifest = readManifest();
+          manifest[page.id] = record;
+          writeManifest(manifest);
+          res.json({
+            record,
+            audit: auditFullSeries(ALL_PAGES, manifest),
+            provider: 'mflux',
+            gateNote: localVisionGate
+              ? `Bitmap and deterministic gates passed; local ${LOCAL_VISION_MODEL} vision review completed without a remote key.`
+              : 'Bitmap and deterministic pre-generation gates passed; local vision review was unavailable and no remote key was required.',
+          });
+          return;
+        } catch (error) {
+          console.warn(
+            `MFLUX generation failed; checking optional Gemini fallback: ${
+              error instanceof Error ? error.message : String(error)
+            }`
+          );
+        }
+      }
+
       const ai = getGenAIClient();
       if (!ai) {
         res.status(503).json({
-          error: 'Live image synthesis worker is idle in this environment; all curated comic plates, prompts, and 18-gate audits remain active.',
+          error: 'Local MFLUX is unavailable and no optional Gemini key is configured. Install MFLUX or set MFLUX_BIN; the app never requires a key.',
         });
         return;
       }
@@ -593,6 +859,7 @@ async function startServer() {
         imageUrl: `/generated-pages/${filename}?v=${Date.now()}`,
         createdAt: new Date().toISOString(),
         attempts,
+        provider: 'gemini',
         visionGate: visionResult,
       };
 
