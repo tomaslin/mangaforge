@@ -1,5 +1,6 @@
 import React from 'react';
 import { BookOpen, Download, ListFilter, SlidersHorizontal } from 'lucide-react';
+import { apiUrl, STATIC_ONLY } from '../utils/runtimeUrl';
 
 export type AppMode = 'viewer' | 'designer';
 export type ActiveDrawer = 'none' | 'volumes' | 'gates' | 'templates';
@@ -29,8 +30,8 @@ export const TopBar: React.FC<TopBarProps> = ({
 }) => {
   const cbrHref =
     activeVolumeFilter === 'all'
-      ? '/api/export/cbr?volume=all'
-      : `/api/export/cbr?volume=${activeVolumeFilter}`;
+      ? apiUrl('/api/export/cbr?volume=all')
+      : apiUrl(`/api/export/cbr?volume=${activeVolumeFilter}`);
   const cbrFilename =
     activeVolumeFilter === 'all'
       ? 'Seven_Blades_Complete_Series.cbr'
@@ -70,7 +71,7 @@ export const TopBar: React.FC<TopBarProps> = ({
               </select>
             </label>
           )}
-          <button
+          {!STATIC_ONLY && <button
             type="button"
             role="tab"
             aria-selected={activeMode === 'viewer'}
@@ -83,8 +84,8 @@ export const TopBar: React.FC<TopBarProps> = ({
           >
             <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
             Viewer
-          </button>
-          <button
+          </button>}
+          {!STATIC_ONLY && <button
             type="button"
             role="tab"
             aria-selected={activeMode === 'designer'}
@@ -97,7 +98,7 @@ export const TopBar: React.FC<TopBarProps> = ({
           >
             <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
             Designer
-          </button>
+          </button>}
         </nav>
 
         {/* Zone 3: Quick Index (Viewer) + Direct CBR Download */}
@@ -112,14 +113,14 @@ export const TopBar: React.FC<TopBarProps> = ({
               Index
             </button>
           )}
-          <a
+          {!STATIC_ONLY && <a
             href={cbrHref}
             download={cbrFilename}
             className="inline-flex items-center gap-1.5 bg-[#E89B3C] px-3 py-1.5 sm:px-3.5 sm:py-2 text-xs font-semibold text-[#0B0B0D] transition-colors hover:bg-[#F2AE57] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E89B3C]"
           >
             <Download className="h-3.5 w-3.5" aria-hidden="true" />
             {cbrLabel}
-          </a>
+          </a>}
         </div>
       </div>
 
@@ -139,7 +140,7 @@ export const TopBar: React.FC<TopBarProps> = ({
             </label>
           </div>
         )}
-        <button
+        {!STATIC_ONLY && <button
           type="button"
           role="tab"
           aria-selected={activeMode === 'viewer'}
@@ -152,8 +153,8 @@ export const TopBar: React.FC<TopBarProps> = ({
         >
           <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
           Viewer
-        </button>
-        <button
+        </button>}
+        {!STATIC_ONLY && <button
           type="button"
           role="tab"
           aria-selected={activeMode === 'designer'}
@@ -166,8 +167,8 @@ export const TopBar: React.FC<TopBarProps> = ({
         >
           <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
           Designer
-        </button>
-        {activeMode === 'viewer' && (
+        </button>}
+        {activeMode === 'viewer' && !STATIC_ONLY && (
           <button
             type="button"
             onClick={onOpenViewerIndex}

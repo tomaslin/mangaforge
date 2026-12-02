@@ -36,6 +36,21 @@ cross between stories.
 
 ## Stories
 
+### la-mujer-que-vendia-ayer — La mujer que vendía ayer
+- **Status:** PILOT COMPLETE — 1 volume, 12 Spanish pages scripted and
+  generated locally with MFLUX; local Gemma review and incorporation are in
+  progress.
+- **Location:** `stories/la-mujer-que-vendia-ayer/` — `BIBLE.md`,
+  `PRODUCTION.md`, `volumes/vol01.ts`, and `assets/images/`.
+- **World:** Qhapaq-9, a neo-Andean future of terrace cities, light quipus,
+  temporal glass, and textile interfaces. Amaru sells actual yesterdays until
+  she discovers an old customer has bought every yesterday in which she was
+  happy.
+- **Palette:** obsidian / night blue / electric turquoise / solar magenta /
+  hot copper / Andean gold. Gate: Andean Temporal Gate — no generic cyberpunk,
+  no invented model lettering, no European medieval props, and no drift from
+  Amaru's copper braids and turquoise-edged mantle.
+
 ### seven-blades — The Seven Blades of Drunken Heaven (醉天七刃)
 - **Status:** live. Vols I–VI complete (32/32, 30/30, 30/30, 28/28, 28/28,
   28/28); 180/288 illustrated, all on the Mac (verified 2026-12-01

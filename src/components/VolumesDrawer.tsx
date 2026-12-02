@@ -9,6 +9,7 @@ import {
   XIAO_BAI_NINE_TAILS,
 } from '../data/bible';
 import type { ComicPage } from '../types/comic';
+import { appUrl } from '../utils/runtimeUrl';
 
 interface VolumesDrawerProps {
   isOpen: boolean;
@@ -231,7 +232,7 @@ export const VolumesDrawer: React.FC<VolumesDrawerProps> = ({
                   {BACKSTAGE_REFERENCE_SHEETS.filter((s) => s.id !== 'seven_swords_sheet').map((sheet) => (
                     <div key={sheet.id} className="border border-stone-800 bg-[#0B0B0D] overflow-hidden">
                       <img
-                        src={sheet.imageUrl}
+                        src={appUrl(sheet.imageUrl)}
                         alt={sheet.title}
                         className="w-full aspect-video object-cover"
                       />
@@ -282,7 +283,7 @@ export const VolumesDrawer: React.FC<VolumesDrawerProps> = ({
               {BACKSTAGE_REFERENCE_SHEETS.filter((s) => s.id === 'seven_swords_sheet').map((sheet) => (
                 <div key={sheet.id} className="border border-stone-800 bg-[#121216] overflow-hidden">
                   <img
-                    src={sheet.imageUrl}
+                        src={appUrl(sheet.imageUrl)}
                     alt={sheet.title}
                     className="w-full aspect-video object-cover"
                   />

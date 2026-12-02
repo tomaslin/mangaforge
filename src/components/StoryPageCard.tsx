@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import type { StoryPageLike } from '../data/stories';
+import { appUrl } from '../utils/runtimeUrl';
 
 interface StoryPageCardProps {
   page: StoryPageLike;
@@ -7,15 +8,18 @@ interface StoryPageCardProps {
 
 export const StoryPageCard: React.FC<StoryPageCardProps> = ({ page }) => {
   const [showScript, setShowScript] = useState(false);
+  const [imageFailed, setImageFailed] = useState(false);
+  const imageUrl = appUrl(page.referenceImage);
 
   return (
     <article id={page.id} className="comic-page-slot scroll-mt-24 border border-stone-800/90 bg-[#111114]">
-      {page.referenceImage ? (
+      {imageUrl && !imageFailed ? (
         <img
-          src={page.referenceImage}
+          src={imageUrl}
           alt={`Volume ${page.volumeNumber}, Page ${page.pageNumber}: ${page.title} — ${page.summary}`}
           loading="lazy"
           decoding="async"
+          onError={() => setImageFailed(true)}
           className="block h-auto w-full object-contain"
         />
       ) : (

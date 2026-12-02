@@ -492,6 +492,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-4',
     crowdDensity: 'isolated',
     charactersPresent: ['gao', 'tie_ji'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p13_dirtier_not_better_1796185841466.jpg',
     narration: ['Gao had never been the better executioner. Tie Ji had the spine, the speed, the training. Gao had the corridor — and the corridor had been built to kill men like Tie Ji.'],
     panels: [
       {

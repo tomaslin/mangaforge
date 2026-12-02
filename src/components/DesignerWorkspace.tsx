@@ -32,6 +32,7 @@ import type {
   SeriesAudit,
 } from '../types/comic';
 import { ComicPageCard } from './ComicPageCard';
+import { apiUrl, appUrl } from '../utils/runtimeUrl';
 
 type DesignerSubTab = 'pages' | 'sheets' | 'gates' | 'export';
 
@@ -102,7 +103,7 @@ export const DesignerWorkspace: React.FC<DesignerWorkspaceProps> = ({
     if (templates.length > 0 || templatesLoading) return;
     setTemplatesLoading(true);
     setTemplatesError(null);
-    fetch('/api/templates')
+    fetch(apiUrl('/api/templates'))
       .then(async (res) => {
         if (!res.ok) throw new Error('Failed to load Markdown templates');
         return res.json() as Promise<{ templates: TemplateFile[] }>;
@@ -609,7 +610,7 @@ export const DesignerWorkspace: React.FC<DesignerWorkspaceProps> = ({
                     className="border border-stone-800 bg-[#121216] overflow-hidden"
                   >
                     <img
-                      src={sheet.imageUrl}
+                      src={appUrl(sheet.imageUrl)}
                       alt={sheet.title}
                       referrerPolicy="no-referrer"
                       className="w-full aspect-video object-cover bg-[#09090B]"
@@ -1077,7 +1078,7 @@ export const DesignerWorkspace: React.FC<DesignerWorkspaceProps> = ({
                 </p>
               </div>
               <a
-                href="/api/export/cbr?volume=all"
+                      href={apiUrl('/api/export/cbr?volume=all')}
                 download="Seven_Blades_Complete_Series.cbr"
                 className="inline-flex items-center gap-2 bg-[#E89B3C] px-4 py-2 text-xs font-semibold text-[#0B0B0D] hover:bg-[#F2AE57]"
               >

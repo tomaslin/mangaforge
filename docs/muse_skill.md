@@ -38,7 +38,8 @@ illustration uses the seinen-manga-ink skill instead.
    Never neon, cables, pipes, chrome robots, lasers, or English signage (§7).
 5. **Gate before accept.** No page enters a volume until it passes the
    deterministic gates (G1–G5, G8, G9, G15–G18) and the eye/vision gate (G6).
-   Max 3 tweaked retries per page, then the fallback ladder (§10).
+   Auto-retry on any failed generation (§10): max 3 reworded attempts per
+   page (original failed attempt counts as attempt 1), then the fallback ladder.
 6. **Never silently omit.** A blocked or failed page stays on the pending list
    by page number until it succeeds or a fallback is explicitly chosen. Never
    report a volume complete while a page is missing.
@@ -813,13 +814,26 @@ reference handling follows the Muse rules below):
 - **Per page:** compile the §9 prompt from the page seed, attach ≤3 refs,
   generate, then eye-gate (§8 checklist) at full resolution before
   accepting. Record attempts + gate result per page.
-- **Blocked generation:** treat a block as a brief to fix. Change ONE
-  element at a time (soften violent wording, move to aftermath, remove a
-  named weapon from the brief, widen the framing), retry the same page.
-  Max 3 tweaked attempts. Then the fallback ladder: aftermath → reaction →
-  evidence → cut the beat and imply it — and say plainly it is a fallback.
-  Never retry the identical refused brief. Never quietly omit a page.
-  Name every still-missing page by number in every progress report.
+- **Blocked generation — AUTO-RETRY, no approval stop.** Any failed
+  generation (`integrity_check_failed`, a provider refusal, a gate-fail
+  after tweaks) automatically triggers a reworded retry inside the run —
+  never a pause, never a user decision point, never a reason to stop
+  while other pages remain. A failure is a prompt problem, never a stop
+  condition. **Never repeat the identical refused call** — that is the
+  one forbidden thing; every retry is a genuinely different composition.
+  **Reword ladder, in order:** (a) reaction framing — the beat shown on
+  a face / in a reaction, the offending element implied, not shown;
+  (b) aftermath framing — the scene just after the beat, evidence rather
+  than the act; (c) evidence framing — an object, shadow, or trace
+  standing in for the beat. **Attempt budget: max 3 reworded attempts
+  per page**, counting the original failed attempt as attempt 1 where
+  applicable. Then the fallback ladder: aftermath → reaction → evidence
+  → cut the beat and imply it — and say plainly it is a fallback. Only
+  then may a page stay missing, named by number in every progress
+  report, with the rewords tried stated. Never quietly omit a page.
+  (The old video-project rule — provider-refused generations are NEVER
+  retried — does NOT apply to manga pages; it governed older video
+  projects only.)
 - **Known drift traps to check first on every return:** Han Jiu slimmed;
   hair gone white/gray; a hat appeared; coat closed; a hip scabbard
   appeared; Xiao Bai tail count ≠ 9 (or 8 after Vol X p11); a third arm;
@@ -903,14 +917,14 @@ reconciliation entry.
 | IV | 28 | 28 | — complete (2026-12-01) |
 | V | 28 | 28 | — complete (2026-12-01; p14 via reworded retry, see §15) |
 | VI | 28 | 28 | — complete (2026-12-01; p22 via reworded retry, see §15) |
-| VII | 28 | 1 (p2) | 27 |
+| VII | 28 | 28 | — complete (2026-12-01) |
 | VIII | 28 | 1 (p28) | 27 |
 | IX | 28 | 1 (p24) | 27 |
 | X | 28 | 1 (p28) | 27 |
-| **Total** | **288** | **180 on Mac** | **108 to generate; run scope (Vols III–VI) COMPLETE 28/28 each** |
+| **Total** | **288** | **207 on Mac** | **81 to generate (Vols VIII–X, 27 each)** |
 
-Current run scope: **Vols III–VI run COMPLETE (28/28 each).**
-Vols VII–X are scripted and out of scope unless the user adds them. Vol I p4
+Current run scope: **Vols III–VII run COMPLETE (28/28 each).**
+Vols VIII–X are scripted and out of scope unless the user adds them. Vol I p4
 was previously flagged (Han Jiu slimmer in top panel, Xiao Bai tail count
 over 9) — re-check it at the next audit, do not re-generate it silently.
 
@@ -1791,6 +1805,32 @@ Vols III–V (72 pages), and the four 0/140 stories' full runs
   a contradicting lettering/dialogue rule (grep-verified). Mac copy
   re-synced with this edit (carries the glyph ban too, which was still
   pending on the Mac).
+- 2026-12-01 — AUTO-RETRY RULE (Tomas direction, 20:24 PST): a failed
+  generation now AUTO-RETRIES — `integrity_check_failed`, a provider
+  refusal, or a gate-fail after tweaks automatically triggers a reworded
+  retry inside the run, no approval pause, no user decision point, no
+  stopping while other pages remain. Replaces the old never-retry
+  practice that left pages missing: Seven Blades Vol V p14 + Vol VI p22
+  (blocked, left missing, later passed on reworded retries at Tomas's
+  direction) and Last Red Lantern Vol IV p13 + Vol V p11 (blocked, left
+  missing by the Lantern coordinator citing the old rule — reworded
+  retries now required, not optional). Reword ladder in order: reaction
+  → aftermath → evidence; max 3 reworded attempts per page (original
+  failed attempt counts as attempt 1); then the fallback ladder, named
+  as fallback; only then may a page stay missing, named by number with
+  the rewords tried stated. The one forbidden thing is repeating the
+  identical refused call. Explicit override: the "provider-refused
+  generations are NEVER retried" rule governed older VIDEO projects
+  only and does NOT apply to manga pages. Applied to: standalone skill
+  orchestrator (§one rule + §Visual production procedure), specialists
+  14 (reword ladder with concrete moves) and 16 (retry loop, attempt
+  budget, reporting requirement), project muse_skill.md §0 rule 5 +
+  §10. §15 entries recording past blocks left unretried are historical
+  records of what happened under the old rule — they stay as records,
+  not live instructions.
+- 2026-12-01 — SEVEN BLADES VOL VII COMPLETE ON MAC: 28/28 (p2 was already wired; p1, p3–p28 generated in this run by 4 parallel page workers — A: p1/p3–p8, B: p9–p14, C: p15–p21, D: p22–p28 — eye-gated, incorporated). No HTTP 429, no refusals, no fallbacks. Seed file lives at `src/data/volumes/vol07.ts` (not `src/data/vol07.ts` as the run brief assumed). Image calls: A 14, B 9, C 16, D 16. Per-page notes: p3 bubble restored by scoped edit after a margin/cup edit deleted it; p5 cup counts corrected by edit (6/8 → 7 in one row); p10/p14 passed on layout retries (three-equal-strips fail); p16 attacker disarmed by an edit then re-armed only in the bottom panel (flag); p17/p18/p19 waist swords fixed by chest-up reframes after scoped edits did nothing; p18 Last Autumn now reads as ghost-cyan afterimage only — 0 distinct blades vs 1 specified (flag, not regenerated; regenerate from the reframe naming the blade if ever redone); p21 exactly 7 distinct blades verified on re-gate; p24 took 5 attempts (waist-out reframe = manual adjustment per the Vol III p4 precedent) + a duplicate-face edit; p26 narration reworded to avoid "bridge" after two text edits returned byte-identical ("blidge" typo); p28 invented bubble removed by edit. Recurring drift this volume: (1) waist sword returned on EVERY full-body/wide shot — chest-up reframing is the reliable fix, scoped edits fixed it only ~half the time; (2) flask drifted to a neck-cord bottle (p17/p19/p20); (3) Han Jiu's chest scar reads as a crossed X rather than a single diagonal line on several Ch 2 pages; (4) Master Wen in a blue headcloth, not a slate skullcap (recurring accepted flag); (5) Xiao Bai tail fans read ~7–8 in several panels (accepted flags). Verified by field count: Mac vol07.ts 28 `referenceImage:` fields, all 28 image files present on the Mac.
+- 2026-12-01 — SEVEN BLADES VOL X COMPLETE ON MAC: 28/28 (p28 pre-wired; pp.1–27 generated in this run by 4 parallel chapter workers — A: pp.1–7, B: pp.8–14, C: pp.15–22, D: pp.23–27 — eye-gated, incorporated on Mac + VM mirror). Transformed Dark Qi Master study generated first (sheet_dark_qi_master_transformed.jpg, eye-gated, VM + Mac sheets dir) and used as ref on Master pages. No refusals reported. One NAMED FALLBACK: p14 'The Fox Falls' (3 full-fan attempts all rendered 9–10 tails against the 8-tail lock) — incorporated as crop/evidence framing, tail fan never shown in full; regenerate from that framing if ever redone. Per-page notes: p3 duplicate Han Jiu removed by scoped edit; p6/p7 passed on retries (cream margins, 4 blades + waist scabbard on p6; three equal strips on p7); p10 passed on layout retry (three equal strips); p11 passed attempt 3 (from-behind reframe; attempt 1 fox gripping a blade, attempt 2 tail as an arm with a hand); p15 passed on retry + scoped edit (waist sword in all 3 panels); p26 took 3 generations (waist scabbard survived 2 edits on attempt 1; attempt 2 had 9 blades on the floor; attempt 3 chest-up reframe with 7-blade foreground row); p27 dialogue gate clean (both lines verbatim, no speaker names). Recurring drift this volume: (1) waist sword returned on nearly every full-body/wide shot — chest-up reframe is the reliable fix, scoped edits fixed it only ~half the time and twice also removed the flask (p25 panel 1, p27 panels 1+3 — flagged); (2) every fresh generation in Ch 4 came back white-guttered — the black-gutter scoped edit worked on all five; (3) Xiao Bai tail fans read ~9–10 in several panels (p8, p10, p11 — accepted flags; p11 panel 1 reads ~8–9); (4) p13 unscripted thin blade in Han Jiu's right hand (flag); p18 Last Autumn note: seed wording "hydraulic cybernetic" was never briefed. Verified by field count: Mac vol10.ts 28 `referenceImage:` fields, all 28 image files present on the Mac (p14 confirmed by files.search). Addendum — Ch 3 detail (worker report delivered after log): 5 rounds, 16 calls (11 generations + 5 scoped edits); p16/p21/p22 passed attempt 1; p17/p18/p20 retries fixed waist sword + cream gutters; p19 needed only a gutter edit. Recurring flag: diagonal chest strap across Han Jiu's bare chest on all pp.15–22 (reads as coat strap, accepted); tiny cyan circuit marks on blades read as small character-like marks (pp.17/19/21/22); faces read younger/leaner on several pages. Gutter-blackening scoped edit worked 3/3 this session — the reliable gutter fix.
+- 2026-12-01 — SEVEN BLADES VOL IX COMPLETE ON MAC: 28/28 (p24 pre-wired; pp.1–9 Worker A, pp.10–18 Worker B, pp.19–23 + 25–28 Worker C — 3 parallel page workers, eye-gated, incorporated on Mac + VM mirror). No provider refusals, no fallbacks used. Rounds: A 8, B 5 (17 image calls), C 6 (22 calls). Coordinator rework: p11 v1 failed the coordinator's verification eye-gate (three equal strips + tail fan reading 11–14 against the 9 lock) — regenerated with varied layout + explicit exactly-nine-tails brief; v2 passed and was incorporated, v1 file left as an orphan on the Mac per the no-delete rule. Per-page notes: p1 16:9 splash verified (verbatim narration, both figures, ink-fracture dark qi); p7 bubble verbatim "You're slower than I remember." (shoulder-gash side ambiguous + thin red scratch across belly, flags); p8 evidence framing (no Han Jiu body) + PIL gutter fix after a generate_image gutter edit failed invalid_resume_id (not repeated); p9 evidence framing, exactly 2 blades; p10 bubble verbatim "Target lock confirmed."; p12 "plasma" never briefed, white-cyan energy lance only; p17 1 real Han Jiu + 3 shadow reflections verified by eye (thin pale internal gutters + panel-4 shadow face fairly solid, flags); p20 panels 1–2 exactly 7 blades, panel 3 six (flag); p21 panel 1 four blades after edits, panels 2–3 seven (flag); p22 bubble verbatim, "runes" never briefed (blue circuit marks); p23 cage as blade subsets per panel with trajectory lines, never all seven together (flag); p25 blood restored by second edit after first edit stripped it; p26 bubble verbatim; p27 dry crooked smirk, not broad grin; p28 narration verbatim "His heart missed two beats. Then three." Recurring drift this volume: (1) waist sword on Han Jiu in full-body/wide shots (hit all three workers — chest-up reframe + scoped edit is the reliable fix, same as Vols VII/X); (2) blade overcount on 7-blade orbit pages (model draws 8–12; scoped blade-removal edits worked where rewording alone did not); (3) Xiao Bai tail fans read 11–14 in some panels (p11 v1 reworked; p14 ~11 in one panel, accepted flag); (4) Master wears a topknot in p6 panel 2 (bible doesn't lock his hairstyle — flag). Verified by field count: Mac vol09.ts 28 `referenceImage:` fields (full read-back), all 28 image files present on the Mac (30 vol09 files in dir = 28 referenced + 2 orphans: superseded p11 v1 + old p24 meridian_duel_v2); VM mirror identical, 28 fields.
 - (Append each volume completion, each blocked page + tweak tried, each
   fallback used, and each gate failure with its correction here.)
 

@@ -11,12 +11,13 @@ import { VolumesDrawer } from './components/VolumesDrawer';
 import { DesignerWorkspace } from './components/DesignerWorkspace';
 import { StoryPageCard } from './components/StoryPageCard';
 import { StoryIndexDrawer } from './components/StoryIndexDrawer';
+import { apiUrl, STATIC_ONLY } from './utils/runtimeUrl';
 
 export default function App() {
   const [activeMode, setActiveMode] = useState<AppMode>(() => {
     if (typeof window !== 'undefined') {
       const params = new URLSearchParams(window.location.search);
-      if (params.get('tab') === 'designer') return 'designer';
+      if (params.get('tab') === 'designer' && !STATIC_ONLY) return 'designer';
     }
     return 'viewer';
   });
@@ -62,7 +63,8 @@ export default function App() {
   );
 
   useEffect(() => {
-    fetch('/api/produce/status')
+    if (STATIC_ONLY) return;
+    fetch(apiUrl('/api/produce/status'))
       .then((res) => (res.ok ? res.json() : null))
       .then(
         (
@@ -134,7 +136,7 @@ export default function App() {
         text: `Generating ${pageId} anchored to reference style plates and auditing via Gate 6...`,
       });
       try {
-        const res = await fetch('/api/produce/generate', {
+        const res = await fetch(apiUrl('/api/produce/generate'), {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
@@ -243,7 +245,7 @@ export default function App() {
       text: `Running Gate 6 Multimodal Vision Consistency Critic on ${pageId}...`,
     });
     try {
-      const res = await fetch('/api/produce/verify', {
+      const res = await fetch(apiUrl('/api/produce/verify'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ pageId }),
@@ -294,7 +296,8 @@ export default function App() {
       <TopBar
         activeMode={activeMode}
         storyTitle={activeStory.title}
-        onSelectMode={(mode) => {
+          onSelectMode={(mode) => {
+            if (STATIC_ONLY && mode === 'designer') return;
           setActiveMode(mode);
           window.scrollTo({ top: 0, behavior: 'smooth' });
         }}
@@ -430,7 +433,7 @@ export default function App() {
             </button>
           </footer>
         </main>
-      ) : (
+      ) : STATIC_ONLY ? null : (
         <DesignerWorkspace
           pages={ALL_PAGES}
           generatedManifest={generatedManifest}

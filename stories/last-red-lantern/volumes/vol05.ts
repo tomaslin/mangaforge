@@ -379,6 +379,7 @@ export const VOL_05_PAGES = [
     layout: 'strip-4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['doctor_luo', 'sister_mei', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p11_doctor_luo_packs_her_tools_1796185677525.jpg',
     narration: ['Doctor Luo packed her tools the way she always laid them out: in a row, like cutlery. A surgeon without tools is just a witness. She had no intention of being a witness.'],
     panels: [
       {

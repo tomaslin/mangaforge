@@ -11,6 +11,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'xiao_bai'],
     narration: ['Night in the Rain Bell Tea House.'],
+    referenceImage: '/src/assets/images/vol07_p01_rain_bell_at_night_1796186475406.jpg',
+    spreadLabel: 'Vol. 07 · Plate 01',
     panels: [
       {
         panelNumber: 1,
@@ -66,6 +68,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol07_p03_the_untouched_cup_1796186475407.jpg',
+    spreadLabel: 'Vol. 07 · Plate 03',
     panels: [
       {
         panelNumber: 1,
@@ -85,6 +89,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     layout: 'grid-3',
     charactersPresent: ['dark_qi_master', 'xiao_bai', 'han_jiu'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol07_p04_you_kept_the_fox_1796186475408.jpg',
+    spreadLabel: 'Vol. 07 · Plate 04',
     panels: [
       {
         panelNumber: 1,
@@ -104,6 +110,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     layout: 'grid-3',
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol07_p05_seven_empty_vessels_1796186475409.jpg',
+    spreadLabel: 'Vol. 07 · Plate 05',
     panels: [
       {
         panelNumber: 1,
@@ -123,6 +131,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     layout: 'grid-3',
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol07_p06_the_cruel_question_1796186475410.jpg',
+    spreadLabel: 'Vol. 07 · Plate 06',
     panels: [
       {
         panelNumber: 1,
@@ -142,6 +152,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     layout: 'cinematic-3',
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol07_p07_get_out_1796186475411.jpg',
+    spreadLabel: 'Vol. 07 · Plate 07',
     panels: [
       {
         panelNumber: 1,
@@ -161,6 +173,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     layout: 'grid-3',
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol07_p08_no_ordinary_mission_1796186475412.jpg',
+    spreadLabel: 'Vol. 07 · Plate 08',
     panels: [
       {
         panelNumber: 1,
@@ -180,6 +194,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     layout: 'grid-4',
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol07_p09_absorbed_patterns_1796186503543.jpg',
+    spreadLabel: 'Vol. 07 · Plate 09',
     panels: [
       {
         panelNumber: 1,
@@ -199,6 +215,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     layout: 'grid-3',
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol07_p10_the_experiment_1796186503601.jpg',
+    spreadLabel: 'Vol. 07 · Plate 10',
     panels: [
       {
         panelNumber: 1,
@@ -218,6 +236,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     layout: 'grid-3',
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol07_p11_the_fragment_in_the_heart_1796186503656.jpg',
+    spreadLabel: 'Vol. 07 · Plate 11',
     panels: [
       {
         panelNumber: 1,
@@ -237,6 +257,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol07_p12_why_wait_1796186503716.jpg',
+    spreadLabel: 'Vol. 07 · Plate 12',
     panels: [
       {
         panelNumber: 1,
@@ -256,6 +278,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     layout: 'grid-3',
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol07_p13_maturation_1796186503772.jpg',
+    spreadLabel: 'Vol. 07 · Plate 13',
     panels: [
       {
         panelNumber: 1,
@@ -274,6 +298,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     locationId: 'loc_rain_bell',
     layout: 'cinematic-3',
     charactersPresent: ['han_jiu', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol07_p14_after_he_leaves_1796186503828.jpg',
+    spreadLabel: 'Vol. 07 · Plate 14',
     panels: [
       {
         panelNumber: 1,
@@ -292,6 +318,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     locationId: 'loc_old_canal',
     layout: 'grid-4',
     charactersPresent: ['han_jiu', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol07_p15_market_ambush_1796186401633.jpg',
+    spreadLabel: 'Vol. 07 · Plate 15',
     panels: [
       {
         panelNumber: 1,
@@ -310,6 +338,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     locationId: 'loc_old_canal',
     layout: 'grid-4',
     charactersPresent: ['han_jiu', 'minor_cast'],
+    referenceImage: '/src/assets/images/vol07_p16_from_the_doorway_1796186547342.jpg',
+    spreadLabel: 'Vol. 07 · Plate 16',
     panels: [
       {
         panelNumber: 1,
@@ -328,6 +358,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     locationId: 'loc_old_canal',
     layout: 'grid-4',
     charactersPresent: ['han_jiu', 'minor_cast'],
+    referenceImage: '/src/assets/images/vol07_p17_out_of_the_mirror_1796186534884.jpg',
+    spreadLabel: 'Vol. 07 · Plate 17',
     panels: [
       {
         panelNumber: 1,
@@ -354,6 +386,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
       maxBladesInFrame: 1,
     },
     charactersPresent: ['han_jiu', 'minor_cast'],
+    referenceImage: '/src/assets/images/vol07_p18_last_autumn_twist_1796186547345.jpg',
+    spreadLabel: 'Vol. 07 · Plate 18',
     panels: [
       {
         panelNumber: 1,
@@ -372,6 +406,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     locationId: 'loc_old_canal',
     layout: 'grid-4',
     charactersPresent: ['han_jiu', 'captain_mei', 'general_lu', 'minor_cast'],
+    referenceImage: '/src/assets/images/vol07_p19_impossible_echoes_1796186609291.jpg',
+    spreadLabel: 'Vol. 07 · Plate 19',
     panels: [
       {
         panelNumber: 1,
@@ -390,6 +426,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     locationId: 'loc_old_canal',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'minor_cast'],
+    referenceImage: '/src/assets/images/vol07_p20_the_ninth_formation_1796186547348.jpg',
+    spreadLabel: 'Vol. 07 · Plate 20',
     panels: [
       {
         panelNumber: 1,
@@ -423,6 +461,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
       maxBladesInFrame: 7,
     },
     charactersPresent: ['han_jiu', 'xiao_bai', 'minor_cast'],
+    referenceImage: '/src/assets/images/vol07_p21_dismantling_the_formation_1796186663793.jpg',
+    spreadLabel: 'Vol. 07 · Plate 21',
     panels: [
       {
         panelNumber: 1,
@@ -441,6 +481,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     locationId: 'loc_old_canal',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol07_p22_the_cost_1796186585485.jpg',
+    spreadLabel: 'Vol. 07 · Plate 22',
     panels: [
       {
         panelNumber: 1,
@@ -459,6 +501,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     locationId: 'loc_old_canal',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol07_p23_critical_scan_1796186585558.jpg',
+    spreadLabel: 'Vol. 07 · Plate 23',
     panels: [
       {
         panelNumber: 1,
@@ -480,6 +524,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     locationId: 'loc_rain_bell',
     layout: 'grid-4',
     charactersPresent: ['han_jiu', 'master_wen'],
+    referenceImage: '/src/assets/images/vol07_p24_shattered_glass_1796186585698.jpg',
+    spreadLabel: 'Vol. 07 · Plate 24',
     panels: [
       {
         panelNumber: 1,
@@ -498,6 +544,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     locationId: 'loc_rain_bell',
     layout: 'grid-3',
     charactersPresent: ['master_wen', 'han_jiu'],
+    referenceImage: '/src/assets/images/vol07_p25_master_wen_repairs_1796186585751.jpg',
+    spreadLabel: 'Vol. 07 · Plate 25',
     panels: [
       {
         panelNumber: 1,
@@ -517,6 +565,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol07_p26_across_the_red_bridge_1796186585816.jpg',
+    spreadLabel: 'Vol. 07 · Plate 26',
     panels: [
       {
         panelNumber: 1,
@@ -536,6 +586,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     layout: 'grid-3',
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol07_p27_the_declaration_1796186585898.jpg',
+    spreadLabel: 'Vol. 07 · Plate 27',
     panels: [
       {
         panelNumber: 1,
@@ -555,6 +607,8 @@ export const VOL_07_PAGES = buildVolumePages(7, [
     layout: 'cinematic-3',
     charactersPresent: ['han_jiu', 'xiao_bai'],
     narration: ['He raised his flask to the dark across the water.'],
+    referenceImage: '/src/assets/images/vol07_p28_then_hurry_1796186586057.jpg',
+    spreadLabel: 'Vol. 07 · Plate 28',
     panels: [
       {
         panelNumber: 1,

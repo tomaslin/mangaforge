@@ -13,6 +13,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
     narration: ['The Heavenly Meridian. A palace built for immortals, about to break.'],
+    referenceImage: '/src/assets/images/vol09_p01_heavenly_meridian_1796186931028.jpg',
+    spreadLabel: 'Vol. 09 · Plate 01',
     panels: [
       {
         panelNumber: 1,
@@ -33,6 +35,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'dark_qi_master', 'xiao_bai'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p02_facing_across_white_jade_1796186931214.jpg',
+    spreadLabel: 'Vol. 09 · Plate 02',
     panels: [
       {
         panelNumber: 1,
@@ -52,6 +56,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     layout: 'grid-4',
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p03_the_black_blade_1796186931381.jpg',
+    spreadLabel: 'Vol. 09 · Plate 03',
     panels: [
       {
         panelNumber: 1,
@@ -78,6 +84,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     },
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p04_bridge_fractured_1796186931534.jpg',
+    spreadLabel: 'Vol. 09 · Plate 04',
     panels: [
       {
         panelNumber: 1,
@@ -105,6 +113,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     },
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p05_the_counterattack_1796186931697.jpg',
+    spreadLabel: 'Vol. 09 · Plate 05',
     panels: [
       {
         panelNumber: 1,
@@ -124,6 +134,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p06_first_cut_1796186931773.jpg',
+    spreadLabel: 'Vol. 09 · Plate 06',
     panels: [
       {
         panelNumber: 1,
@@ -143,6 +155,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p07_slower_than_memory_1796186931941.jpg',
+    spreadLabel: 'Vol. 09 · Plate 07',
     panels: [
       {
         panelNumber: 1,
@@ -162,6 +176,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     layout: 'grid-4',
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p08_neural_disruption_1796186931983.jpg',
+    spreadLabel: 'Vol. 09 · Plate 08',
     panels: [
       {
         panelNumber: 1,
@@ -188,6 +204,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     },
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p09_fallen_blades_1796186932139.jpg',
+    spreadLabel: 'Vol. 09 · Plate 09',
     panels: [
       {
         panelNumber: 1,
@@ -208,6 +226,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     layout: 'grid-4',
     charactersPresent: ['xiao_bai', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p10_xiao_bai_strikes_1796186624567.jpg',
+    spreadLabel: 'Vol. 09 · Plate 10',
     panels: [
       {
         panelNumber: 1,
@@ -227,6 +247,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     layout: 'cinematic-3',
     charactersPresent: ['xiao_bai', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p11_nine_independent_weapons_1796186826266.jpg',
+    spreadLabel: 'Vol. 09 · Plate 11',
     panels: [
       {
         panelNumber: 1,
@@ -246,6 +268,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     layout: 'grid-4',
     charactersPresent: ['xiao_bai', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p12_the_plasma_spear_1796186624983.jpg',
+    spreadLabel: 'Vol. 09 · Plate 12',
     panels: [
       {
         panelNumber: 1,
@@ -266,6 +290,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     layout: 'grid-3',
     charactersPresent: ['dark_qi_master', 'xiao_bai'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p13_first_blood_in_centuries_1796186625262.jpg',
+    spreadLabel: 'Vol. 09 · Plate 13',
     panels: [
       {
         panelNumber: 1,
@@ -285,6 +311,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     layout: 'grid-3',
     charactersPresent: ['dark_qi_master', 'xiao_bai'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p14_thrown_across_the_lake_1796186625489.jpg',
+    spreadLabel: 'Vol. 09 · Plate 14',
     panels: [
       {
         panelNumber: 1,
@@ -304,6 +332,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     layout: 'splash',
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p15_spatial_distortion_1796186625712.jpg',
+    spreadLabel: 'Vol. 09 · Plate 15',
     panels: [
       {
         panelNumber: 1,
@@ -323,6 +353,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     layout: 'grid-4',
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p16_the_rising_lotus_lake_1796186626077.jpg',
+    spreadLabel: 'Vol. 09 · Plate 16',
     panels: [
       {
         panelNumber: 1,
@@ -341,6 +373,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     locationId: 'loc_heavenly_meridian',
     layout: 'grid-5',
     charactersPresent: ['han_jiu'],
+    referenceImage: '/src/assets/images/vol09_p17_mirrored_copies_1796186626435.jpg',
+    spreadLabel: 'Vol. 09 · Plate 17',
     panels: [
       {
         panelNumber: 1,
@@ -360,6 +394,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     layout: 'cinematic-3',
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p18_through_the_white_pillar_1796186626346.jpg',
+    spreadLabel: 'Vol. 09 · Plate 18',
     panels: [
       {
         panelNumber: 1,
@@ -379,6 +415,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     locationId: 'loc_heavenly_meridian',
     layout: 'grid-3',
     charactersPresent: ['han_jiu'],
+    referenceImage: '/src/assets/images/vol09_p19_blood_and_breath_1796186693996.jpg',
+    spreadLabel: 'Vol. 09 · Plate 19',
     panels: [
       {
         panelNumber: 1,
@@ -396,6 +434,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     summary: 'Han Jiu recalls the two fallen blades and locks all seven into Unit Seven’s original interlocking orbit.',
     locationId: 'loc_heavenly_meridian',
     layout: 'grid-4',
+    referenceImage: '/src/assets/images/vol09_p20_ninth_formation_awakens_1796186694133.jpg',
+    spreadLabel: 'Vol. 09 · Plate 20',
     activeSwords: [
       'heavens_fang',
       'drunken_moon',
@@ -429,6 +469,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     summary: 'The seven swords weave a relentless geometric cage of intersecting trajectories closing around the Master.',
     locationId: 'loc_heavenly_meridian',
     layout: 'cinematic-3',
+    referenceImage: '/src/assets/images/vol09_p21_rotating_cage_1796186694270.jpg',
+    spreadLabel: 'Vol. 09 · Plate 21',
     activeSwords: [
       'heavens_fang',
       'drunken_moon',
@@ -464,6 +506,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     locationId: 'loc_heavenly_meridian',
     layout: 'grid-4',
     charactersPresent: ['xiao_bai', 'han_jiu'],
+    referenceImage: '/src/assets/images/vol09_p22_xiao_bai_returns_1796186694407.jpg',
+    spreadLabel: 'Vol. 09 · Plate 22',
     panels: [
       {
         panelNumber: 1,
@@ -481,6 +525,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     summary: 'With reflections frozen, the Dark Qi Master is locked squarely inside the seven-blade cage.',
     locationId: 'loc_heavenly_meridian',
     layout: 'grid-3',
+    referenceImage: '/src/assets/images/vol09_p23_sprung_trap_1796186694544.jpg',
+    spreadLabel: 'Vol. 09 · Plate 23',
     activeSwords: [
       'heavens_fang',
       'drunken_moon',
@@ -554,6 +600,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     summary: 'The Dark Qi Master looks slowly down at the narrow silver blade protruding through his black silk coat.',
     locationId: 'loc_heavenly_meridian',
     layout: 'grid-3',
+    referenceImage: '/src/assets/images/vol09_p25_looking_down_at_steel_1796186694681.jpg',
+    spreadLabel: 'Vol. 09 · Plate 25',
     activeSwords: ['heavens_fang'],
     combatPhysics: {
       attackerSide: 'han_jiu',
@@ -582,6 +630,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     layout: 'grid-3',
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p26_nine_hundred_years_1796186694818.jpg',
+    spreadLabel: 'Vol. 09 · Plate 26',
     panels: [
       {
         panelNumber: 1,
@@ -601,6 +651,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol09_p27_started_earlier_1796186694955.jpg',
+    spreadLabel: 'Vol. 09 · Plate 27',
     panels: [
       {
         panelNumber: 1,
@@ -621,6 +673,8 @@ export const VOL_09_PAGES = buildVolumePages(9, [
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'restrained',
     narration: ['His heart missed two beats. Then three.'],
+    referenceImage: '/src/assets/images/vol09_p28_black_tide_1796186695092.jpg',
+    spreadLabel: 'Vol. 09 · Plate 28',
     panels: [
       {
         panelNumber: 1,

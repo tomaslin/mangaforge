@@ -2,19 +2,34 @@
 <img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
 </div>
 
-# Run and deploy your AI Studio app
+# MangaForge
 
-This contains everything you need to run your app locally.
+MangaForge is a Vite/React graphic-novel reader and production workspace.
 
-View your app in AI Studio: https://ai.studio/apps/975020b6-bc74-4079-86fb-ba4fabcbd7e7
+## Run locally
 
-## Run Locally
+```bash
+npm install
+npm run dev
+```
 
-**Prerequisites:**  Node.js
+Open `http://localhost:3000`. The optional Express server enables image
+generation and audit endpoints; the reader itself also works as a static build.
 
+## Publish on GitHub Pages
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+The repository includes [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml).
+Push the repository to GitHub, then select **Settings → Pages → GitHub Actions**
+as the source. Every push to `main` will type-check, build, and deploy `dist`.
+
+The build uses relative URLs and copies the data-driven story images into the
+static artifact, so it works at a GitHub Pages project URL without changing the
+repository name in configuration.
+
+For a local production check:
+
+```bash
+npm run lint
+npm run build
+npx vite preview
+```

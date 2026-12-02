@@ -39,6 +39,7 @@ import { VOL_02_PAGES as LIBRARY_02 } from '../../stories/library-borrowed-lives
 import { VOL_03_PAGES as LIBRARY_03 } from '../../stories/library-borrowed-lives/volumes/vol03';
 import { VOL_04_PAGES as LIBRARY_04 } from '../../stories/library-borrowed-lives/volumes/vol04';
 import { VOL_05_PAGES as LIBRARY_05 } from '../../stories/library-borrowed-lives/volumes/vol05';
+import { VOL_01_PAGES as YESTERDAY_01 } from '../../stories/la-mujer-que-vendia-ayer/volumes/vol01';
 
 export interface StoryPanelLike {
   panelNumber: number;
@@ -82,6 +83,9 @@ type RawPage = Pick<StoryPageLike, 'chapterNumber' | 'chapterTitle' | 'pageNumbe
 
 function normalizeImagePath(referenceImage: string | undefined): string | undefined {
   if (!referenceImage) return undefined;
+  if (referenceImage.startsWith('/stories/')) {
+    return `/story-assets/${referenceImage.slice('/stories/'.length)}`;
+  }
   if (referenceImage.startsWith('/')) return referenceImage;
   if (referenceImage.startsWith('stories/')) {
     return `/story-assets/${referenceImage.slice('stories/'.length)}`;
@@ -123,7 +127,10 @@ export const STORY_DEFINITIONS: StoryDefinition[] = [
     description: SERIES_META.centralThesis,
     tone: 'Silkpunk wuxia noir · dark comedy · tragic action',
     palette: 'Rain-slate indigo, lantern amber, cyan spirit-circuit, crimson ink',
-    pages: normalizePages('seven-blades', ALL_PAGES as unknown as RawPage[]),
+    // Keep the complete ComicPage shape for the production reader. Reducing
+    // these pages to StoryPageLike drops fields used by ComicPageCard such as
+    // activeSwords, locationId, and charactersPresent.
+    pages: ALL_PAGES,
   },
   {
     id: 'ashen-throne',
@@ -187,6 +194,15 @@ export const STORY_DEFINITIONS: StoryDefinition[] = [
     tone: 'Magical realism · paperwork comedy · memory mystery',
     palette: 'Ink-black, paper-cream, sepia, banker-lamp green, brass, tango red',
     pages: storyPages('library-borrowed-lives', [LIBRARY_01, LIBRARY_02, LIBRARY_03, LIBRARY_04, LIBRARY_05]),
+  },
+  {
+    id: 'la-mujer-que-vendia-ayer',
+    title: 'La mujer que vendía ayer',
+    nativeTitle: 'La mujer que vendía ayer',
+    description: 'En Qhapaq-9, Amaru vende ayeres reales hasta descubrir que alguien compró todos los días en que ella fue feliz.',
+    tone: 'Ciencia ficción temporal · misterio íntimo · futurismo neoandino',
+    palette: 'Obsidiana, turquesa eléctrico, magenta solar, cobre caliente, dorado andino',
+    pages: storyPages('la-mujer-que-vendia-ayer', [YESTERDAY_01]),
   },
 ];
 

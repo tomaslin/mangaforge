@@ -12,6 +12,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'transforming',
     narration: ['Nine hundred years of restraint unraveled in ink and fracture.'],
+    referenceImage: '/src/assets/images/vol10_p01_transformation_1796186395952.jpg',
+    spreadLabel: 'Vol. 10 · Plate 01',
     panels: [
       {
         panelNumber: 1,
@@ -32,6 +34,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     layout: 'grid-4',
     charactersPresent: ['dark_qi_master'],
     darkQiMasterForm: 'transforming',
+    referenceImage: '/src/assets/images/vol10_p02_bladed_limbs_1796186396129.jpg',
+    spreadLabel: 'Vol. 10 · Plate 02',
     panels: [
       {
         panelNumber: 1,
@@ -51,6 +55,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     layout: 'cinematic-3',
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'transforming',
+    referenceImage: '/src/assets/images/vol10_p03_shattering_meridian_1796186469881.jpg',
+    spreadLabel: 'Vol. 10 · Plate 03',
     panels: [
       {
         panelNumber: 1,
@@ -69,6 +75,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     locationId: 'loc_heavenly_meridian',
     layout: 'grid-3',
     charactersPresent: ['han_jiu'],
+    referenceImage: '/src/assets/images/vol10_p04_refusing_to_fall_1796186396416.jpg',
+    spreadLabel: 'Vol. 10 · Plate 04',
     panels: [
       {
         panelNumber: 1,
@@ -88,6 +96,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     layout: 'grid-4',
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'transforming',
+    referenceImage: '/src/assets/images/vol10_p05_storm_of_black_blades_1796186470059.jpg',
+    spreadLabel: 'Vol. 10 · Plate 05',
     panels: [
       {
         panelNumber: 1,
@@ -105,6 +115,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     summary: 'Empty Mirror and Iron Funeral lock together overhead, taking bone-rattling impact after impact.',
     locationId: 'loc_heavenly_meridian',
     layout: 'grid-4',
+    referenceImage: '/src/assets/images/vol10_p06_iron_and_mirror_1796186520263.jpg',
+    spreadLabel: 'Vol. 10 · Plate 06',
     activeSwords: ['empty_mirror', 'iron_funeral'],
     combatPhysics: {
       attackerSide: 'opponent',
@@ -132,6 +144,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     summary: 'A cardiac spasm shoots down Han Jiu’s arm; Red Thunder drops spinning into the lotus lake.',
     locationId: 'loc_heavenly_meridian',
     layout: 'grid-3',
+    referenceImage: '/src/assets/images/vol10_p07_losing_control_1796186520437.jpg',
+    spreadLabel: 'Vol. 10 · Plate 07',
     activeSwords: ['red_thunder'],
     combatPhysics: {
       attackerSide: 'opponent',
@@ -159,6 +173,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     layout: 'grid-3',
     charactersPresent: ['xiao_bai', 'dark_qi_master'],
     darkQiMasterForm: 'transforming',
+    referenceImage: '/src/assets/images/vol10_p08_the_realization_1796186626609.jpg',
+    spreadLabel: 'Vol. 10 · Plate 08',
     panels: [
       {
         panelNumber: 1,
@@ -178,6 +194,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     layout: 'grid-3',
     charactersPresent: ['dark_qi_master'],
     darkQiMasterForm: 'transforming',
+    referenceImage: '/src/assets/images/vol10_p09_dense_shields_1796186626610.jpg',
+    spreadLabel: 'Vol. 10 · Plate 09',
     panels: [
       {
         panelNumber: 1,
@@ -196,6 +214,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     locationId: 'loc_heavenly_meridian',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol10_p10_silent_signal_1796186626611.jpg',
+    spreadLabel: 'Vol. 10 · Plate 10',
     panels: [
       {
         panelNumber: 1,
@@ -216,6 +236,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     charactersPresent: ['xiao_bai', 'dark_qi_master'],
     darkQiMasterForm: 'transforming',
     narration: ['Eighth tail: overloaded.'],
+    referenceImage: '/src/assets/images/vol10_p11_sacrifice_eighth_tail_1796186626612.jpg',
+    spreadLabel: 'Vol. 10 · Plate 11',
     panels: [
       {
         panelNumber: 1,
@@ -236,6 +258,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     layout: 'splash',
     charactersPresent: ['xiao_bai', 'dark_qi_master'],
     darkQiMasterForm: 'transforming',
+    referenceImage: '/src/assets/images/vol10_p12_white_blue_pulse_1796186626613.jpg',
+    spreadLabel: 'Vol. 10 · Plate 12',
     panels: [
       {
         panelNumber: 1,
@@ -256,6 +280,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     layout: 'grid-3',
     charactersPresent: ['dark_qi_master', 'han_jiu'],
     darkQiMasterForm: 'transforming',
+    referenceImage: '/src/assets/images/vol10_p13_the_opening_1796186626614.jpg',
+    spreadLabel: 'Vol. 10 · Plate 13',
     panels: [
       {
         panelNumber: 1,
@@ -274,6 +300,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     locationId: 'loc_heavenly_meridian',
     layout: 'grid-3',
     charactersPresent: ['xiao_bai'],
+    referenceImage: '/src/assets/images/vol10_p14_the_fox_falls_1796186778101.jpg',
+    spreadLabel: 'Vol. 10 · Plate 14',
     panels: [
       {
         panelNumber: 1,
@@ -307,6 +335,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
       maxBladesInFrame: 7,
     },
     charactersPresent: ['han_jiu'],
+    referenceImage: '/src/assets/images/vol10_p15_all_seven_summoned_1796186626295.jpg',
+    spreadLabel: 'Vol. 10 · Plate 15',
     panels: [
       {
         panelNumber: 1,
@@ -333,6 +363,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     },
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'transforming',
+    referenceImage: '/src/assets/images/vol10_p16_one_heavens_fang_1796186489799.jpg',
+    spreadLabel: 'Vol. 10 · Plate 16',
     panels: [
       {
         panelNumber: 1,
@@ -359,6 +391,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     },
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'transforming',
+    referenceImage: '/src/assets/images/vol10_p17_two_drunken_moon_1796186626582.jpg',
+    spreadLabel: 'Vol. 10 · Plate 17',
     panels: [
       {
         panelNumber: 1,
@@ -385,6 +419,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     },
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'transforming',
+    referenceImage: '/src/assets/images/vol10_p18_three_iron_funeral_1796186597150.jpg',
+    spreadLabel: 'Vol. 10 · Plate 18',
     panels: [
       {
         panelNumber: 1,
@@ -412,6 +448,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     },
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'transforming',
+    referenceImage: '/src/assets/images/vol10_p19_four_whispering_silk_1796186626785.jpg',
+    spreadLabel: 'Vol. 10 · Plate 19',
     panels: [
       {
         panelNumber: 1,
@@ -438,6 +476,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     },
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'transforming',
+    referenceImage: '/src/assets/images/vol10_p20_five_red_thunder_1796186786445.jpg',
+    spreadLabel: 'Vol. 10 · Plate 20',
     panels: [
       {
         panelNumber: 1,
@@ -465,6 +505,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     },
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'transforming',
+    referenceImage: '/src/assets/images/vol10_p21_six_empty_mirror_1796186712568.jpg',
+    spreadLabel: 'Vol. 10 · Plate 21',
     panels: [
       {
         panelNumber: 1,
@@ -491,6 +533,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     },
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'transforming',
+    referenceImage: '/src/assets/images/vol10_p22_seven_last_autumn_1796186712708.jpg',
+    spreadLabel: 'Vol. 10 · Plate 22',
     panels: [
       {
         panelNumber: 1,
@@ -510,6 +554,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     layout: 'grid-4',
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'human-defeated',
+    referenceImage: '/src/assets/images/vol10_p23_broken_back_to_flesh_1796186688964.jpg',
+    spreadLabel: 'Vol. 10 · Plate 23',
     panels: [
       {
         panelNumber: 1,
@@ -536,6 +582,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     },
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'human-defeated',
+    referenceImage: '/src/assets/images/vol10_p24_killing_strike_1796186688964.jpg',
+    spreadLabel: 'Vol. 10 · Plate 24',
     panels: [
       {
         panelNumber: 1,
@@ -554,6 +602,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     locationId: 'loc_heavenly_meridian',
     layout: 'grid-4',
     charactersPresent: ['han_jiu'],
+    referenceImage: '/src/assets/images/vol10_p25_cardiac_failure_1796186688964.jpg',
+    spreadLabel: 'Vol. 10 · Plate 25',
     panels: [
       {
         panelNumber: 1,
@@ -573,6 +623,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     layout: 'grid-5',
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'human-defeated',
+    referenceImage: '/src/assets/images/vol10_p26_seven_falling_swords_1796186688964.jpg',
+    spreadLabel: 'Vol. 10 · Plate 26',
     panels: [
       {
         panelNumber: 1,
@@ -593,6 +645,8 @@ export const VOL_10_PAGES = buildVolumePages(10, [
     layout: 'cinematic-3',
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'human-defeated',
+    referenceImage: '/src/assets/images/vol10_p27_already_extraordinary_1796186688964.jpg',
+    spreadLabel: 'Vol. 10 · Plate 27',
     panels: [
       {
         panelNumber: 1,

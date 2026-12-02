@@ -6,14 +6,16 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Relative URLs allow the built site to work from a GitHub Pages project
+    // subpath without knowing the repository name at build time.
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
-      // Copies src/assets into dist/ so root-relative URLs like
-      // "/src/assets/images/..." (e.g. generate_image output) still resolve
-      // in production builds. Do not remove.
+      // Copies unbundled story images into dist/ because they are referenced
+      // by data strings rather than imported as Vite modules.
       {
-        name: 'copy-unbundled-src-assets',
+        name: 'copy-unbundled-story-assets',
         apply: 'build',
         closeBundle(error?: Error): void {
           if (error) {
@@ -24,6 +26,15 @@ export default defineConfig(() => {
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
+          }
+          const storyAssets = path.resolve(__dirname, 'stories');
+          const distStoryAssets = path.resolve(distDir, 'story-assets');
+          if (fs.existsSync(distDir) && fs.existsSync(storyAssets)) {
+            fs.cpSync(storyAssets, distStoryAssets, {
+              recursive: true,
+              force: true,
+              filter: (source) => !source.includes(`${path.sep}volumes${path.sep}`),
+            });
           }
         },
       },

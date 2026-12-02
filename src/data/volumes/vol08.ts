@@ -11,6 +11,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     layout: 'splash',
     charactersPresent: ['han_jiu'],
     narration: ['The Empire loved spectacles. Even at the edge of the grave.'],
+    referenceImage: '/src/assets/images/vol08_p01_imperial_decree_1796186471856.jpg',
+    spreadLabel: 'Vol. 08 · Plate 1',
     panels: [
       {
         panelNumber: 1,
@@ -30,6 +32,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_rain_bell',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'su_yan'],
+    referenceImage: '/src/assets/images/vol08_p02_the_grand_prize_1796186414084.jpg',
+    spreadLabel: 'Vol. 08 · Plate 2',
     panels: [
       {
         panelNumber: 1,
@@ -48,6 +52,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_rain_bell',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'su_yan'],
+    referenceImage: '/src/assets/images/vol08_p03_bait_for_a_monster_1796186414084.jpg',
+    spreadLabel: 'Vol. 08 · Plate 3',
     panels: [
       {
         panelNumber: 1,
@@ -66,6 +72,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_rain_bell',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'su_yan'],
+    referenceImage: '/src/assets/images/vol08_p04_the_surgical_offer_1796186674908.jpg',
+    spreadLabel: 'Vol. 08 · Plate 4',
     panels: [
       {
         panelNumber: 1,
@@ -84,6 +92,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_rain_bell',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'su_yan'],
+    referenceImage: '/src/assets/images/vol08_p05_the_refusal_1796186586540.jpg',
+    spreadLabel: 'Vol. 08 · Plate 5',
     panels: [
       {
         panelNumber: 1,
@@ -102,6 +112,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_rain_bell',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol08_p06_xiao_bais_warning_1796186586540.jpg',
+    spreadLabel: 'Vol. 08 · Plate 6',
     panels: [
       {
         panelNumber: 1,
@@ -120,6 +132,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_tournament_hall',
     layout: 'grid-4',
     charactersPresent: ['han_jiu', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol08_p07_entering_the_final_bracket_1796186586540.jpg',
+    spreadLabel: 'Vol. 08 · Plate 7',
     panels: [
       {
         panelNumber: 1,
@@ -138,6 +152,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_tournament_hall',
     layout: 'grid-4',
     charactersPresent: ['minor_cast'],
+    referenceImage: '/src/assets/images/vol08_p08_glass_dragon_1796186674908.jpg',
+    spreadLabel: 'Vol. 08 · Plate 8',
     panels: [
       {
         panelNumber: 1,
@@ -156,6 +172,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_tournament_hall',
     layout: 'grid-4',
     charactersPresent: ['minor_cast'],
+    referenceImage: '/src/assets/images/vol08_p09_hundred_hands_1796186800822.jpg',
+    spreadLabel: 'Vol. 08 · Plate 9',
     panels: [
       {
         panelNumber: 1,
@@ -174,6 +192,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_tournament_hall',
     layout: 'grid-4',
     charactersPresent: ['minor_cast'],
+    referenceImage: '/src/assets/images/vol08_p10_golden_abbot_1796186800822.jpg',
+    spreadLabel: 'Vol. 08 · Plate 10',
     panels: [
       {
         panelNumber: 1,
@@ -192,6 +212,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_tournament_hall',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'minor_cast'],
+    referenceImage: '/src/assets/images/vol08_p11_late_arrival_1796186952260.jpg',
+    spreadLabel: 'Vol. 08 · Plate 11',
     panels: [
       {
         panelNumber: 1,
@@ -217,6 +239,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
       maxBladesInFrame: 2,
     },
     charactersPresent: ['han_jiu', 'minor_cast'],
+    referenceImage: '/src/assets/images/vol08_p12_shattering_the_prisms_1796187123783.jpg',
+    spreadLabel: 'Vol. 08 · Plate 12',
     panels: [
       {
         panelNumber: 1,
@@ -242,6 +266,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
       maxBladesInFrame: 1,
     },
     charactersPresent: ['han_jiu', 'minor_cast'],
+    referenceImage: '/src/assets/images/vol08_p13_redirecting_the_swarm_1796187249358.jpg',
+    spreadLabel: 'Vol. 08 · Plate 13',
     panels: [
       {
         panelNumber: 1,
@@ -260,6 +286,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_tournament_hall',
     layout: 'cinematic-3',
     charactersPresent: ['han_jiu', 'xiao_bai', 'su_yan'],
+    referenceImage: '/src/assets/images/vol08_p14_nearly_collapsing_1796186927368.jpg',
+    spreadLabel: 'Vol. 08 · Plate 14',
     panels: [
       {
         panelNumber: 1,
@@ -278,6 +306,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_tournament_hall',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'minor_cast'],
+    referenceImage: '/src/assets/images/vol08_p15_the_golden_abbot_enters_1796187421074.jpg',
+    spreadLabel: 'Vol. 08 · Plate 15',
     panels: [
       {
         panelNumber: 1,
@@ -296,6 +326,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_tournament_hall',
     layout: 'grid-4',
     charactersPresent: ['han_jiu', 'minor_cast'],
+    referenceImage: '/src/assets/images/vol08_p16_familiar_artificial_forms_1796187542328.jpg',
+    spreadLabel: 'Vol. 08 · Plate 16',
     panels: [
       {
         panelNumber: 1,
@@ -321,6 +353,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
       maxBladesInFrame: 2,
     },
     charactersPresent: ['han_jiu', 'minor_cast'],
+    referenceImage: '/src/assets/images/vol08_p17_struggling_to_hold_1796187542328.jpg',
+    spreadLabel: 'Vol. 08 · Plate 17',
     panels: [
       {
         panelNumber: 1,
@@ -339,6 +373,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_tournament_hall',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol08_p18_irregular_rhythm_1796187279979.jpg',
+    spreadLabel: 'Vol. 08 · Plate 18',
     panels: [
       {
         panelNumber: 1,
@@ -416,6 +452,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_tournament_hall',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'xiao_bai', 'su_yan'],
+    referenceImage: '/src/assets/images/vol08_p21_barely_standing_1796187478855.jpg',
+    spreadLabel: 'Vol. 08 · Plate 21',
     panels: [
       {
         panelNumber: 1,
@@ -434,6 +472,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_memorial_district',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol08_p22_the_imperial_vault_1796187588639.jpg',
+    spreadLabel: 'Vol. 08 · Plate 22',
     panels: [
       {
         panelNumber: 1,
@@ -453,6 +493,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     layout: 'grid-4',
     charactersPresent: ['han_jiu', 'dark_qi_master'],
     darkQiMasterForm: 'restrained',
+    referenceImage: '/src/assets/images/vol08_p23_centuries_of_paintings_1796187733426.jpg',
+    spreadLabel: 'Vol. 08 · Plate 23',
     panels: [
       {
         panelNumber: 1,
@@ -489,6 +531,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_old_canal',
     layout: 'grid-4',
     charactersPresent: ['han_jiu', 'su_yan', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol08_p25_the_farewell_banquet_1796187673693.jpg',
+    spreadLabel: 'Vol. 08 · Plate 25',
     panels: [
       {
         panelNumber: 1,
@@ -510,6 +554,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_rain_bell',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'master_wen', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol08_p26_master_wen_knows_1796187733426.jpg',
+    spreadLabel: 'Vol. 08 · Plate 26',
     panels: [
       {
         panelNumber: 1,

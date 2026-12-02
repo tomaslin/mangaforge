@@ -3,6 +3,7 @@ import { Eye, Sparkles, FileText, ShieldCheck, AlertTriangle } from 'lucide-reac
 import { LOCATIONS, SEVEN_SWORDS } from '../data/bible';
 import { buildPagePrompt } from '../pipeline/promptBuilder';
 import type { ComicPage, GeneratedPageRecord } from '../types/comic';
+import { appUrl } from '../utils/runtimeUrl';
 
 interface ComicPageCardProps {
   page: ComicPage;
@@ -43,7 +44,7 @@ export const ComicPageCard: React.FC<ComicPageCardProps> = ({
   const [showScript, setShowScript] = useState(false);
   const [imgError, setImgError] = useState(false);
 
-  const imageUrl = generatedRecord?.imageUrl ?? page.referenceImage;
+  const imageUrl = appUrl(generatedRecord?.imageUrl ?? page.referenceImage);
   const location = LOCATIONS[page.locationId];
   const swordNames = page.activeSwords
     .map((sid) => SEVEN_SWORDS.find((s) => s.id === sid)?.name ?? sid)
