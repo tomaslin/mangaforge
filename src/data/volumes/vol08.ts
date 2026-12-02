@@ -400,6 +400,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
       maxBladesInFrame: 2,
     },
     charactersPresent: ['han_jiu', 'captain_mei', 'minor_cast'],
+    referenceImage: '/src/assets/images/vol08_p19_captain_meis_pivot_1796188240195.jpg',
+    spreadLabel: 'Vol. 08 · Plate 19',
     panels: [
       {
         panelNumber: 1,
@@ -433,6 +435,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
       maxBladesInFrame: 7,
     },
     charactersPresent: ['han_jiu', 'minor_cast'],
+    referenceImage: '/src/assets/images/vol08_p20_seven_blade_victory_1796188431329.jpg',
+    spreadLabel: 'Vol. 08 · Plate 20',
     panels: [
       {
         panelNumber: 1,

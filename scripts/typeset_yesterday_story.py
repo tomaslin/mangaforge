@@ -26,6 +26,14 @@ CAPTIONS = [
     ("Amaru no destruyó los ayeres. Solo dejó de venderlos.", "TADEO: ¿Y si mañana se nos olvida?   AMARU: Entonces nos volveremos a encontrar."),
 ]
 
+# A few MFLUX generations added extra white balloons despite the no-text
+# instruction. Cover only those exact regions with a deliberate temporal UI
+# plate; no model-generated glyphs are allowed to survive into the final page.
+CLEANUP_BOXES = {
+    4: (304, 294, 502, 452),
+    12: (360, 318, 505, 446),
+}
+
 
 def wrap(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont, max_width: int) -> str:
     words = text.split()
@@ -78,6 +86,11 @@ def main() -> None:
         image = Image.open(path).convert("RGB")
         draw = ImageDraw.Draw(image, "RGBA")
         width, height = image.size
+
+        if index in CLEANUP_BOXES:
+            cleanup = CLEANUP_BOXES[index]
+            draw.rounded_rectangle(cleanup, radius=16, fill=(8, 10, 16, 255), outline=(77, 184, 255, 255), width=2)
+            draw.text((cleanup[0] + 12, cleanup[1] + 12), "FRAGMENTO", font=label_font, fill=(184, 232, 232, 255))
 
         # The image model only supplies composition. These balloons and their
         # lettering are deterministic raster geometry, so Spanish never drifts
