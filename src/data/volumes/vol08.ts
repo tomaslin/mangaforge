@@ -513,6 +513,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_memorial_district',
     layout: 'grid-3',
     charactersPresent: ['han_jiu', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol08_p24_nine_hundred_years_1796187933723.jpg',
+    spreadLabel: 'Vol. 08 · Plate 24',
     panels: [
       {
         panelNumber: 1,
@@ -574,6 +576,8 @@ export const VOL_08_PAGES = buildVolumePages(8, [
     locationId: 'loc_rain_bell',
     layout: 'cinematic-3',
     charactersPresent: ['han_jiu', 'xiao_bai'],
+    referenceImage: '/src/assets/images/vol08_p27_last_pour_for_the_seven_1796188030667.jpg',
+    spreadLabel: 'Vol. 08 · Plate 27',
     panels: [
       {
         panelNumber: 1,
