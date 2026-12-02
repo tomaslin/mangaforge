@@ -1,0 +1,8 @@
+{
+  "name": "Remix MangaForge",
+  "description": "An AI-powered suite for generating consistent, high-quality manga sequences from detailed story scripts with precise artistic control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
