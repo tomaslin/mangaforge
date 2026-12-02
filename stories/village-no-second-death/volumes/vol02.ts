@@ -6,6 +6,7 @@
 export const VOL_02_PAGES = [
   {
     pageNumber: 1,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p01_the-tracks-go-down_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'The Tracks Go Down',
@@ -35,6 +36,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 2,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p02_the-shed_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'The Shed',
@@ -70,6 +72,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 3,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p03_he-does-not-deny-it_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'He Does Not Deny It',
@@ -111,6 +114,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 4,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p04_three-winters-ago_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'Three Winters Ago',
@@ -152,6 +156,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 5,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p05_what-the-field-holds_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'What the Field Holds',
@@ -187,6 +192,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 6,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p06_the-well-at-dusk_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'The Well at Dusk',
@@ -228,6 +234,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 7,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p07_more-of-us-in-me-than-me_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'More of Us in Me Than Me',
@@ -269,6 +276,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 8,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p08_the-right-question_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'The Right Question',
@@ -310,6 +318,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 9,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p09_granny-wu-tells-the-founding_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'Granny Wu Tells the Founding',
@@ -345,6 +354,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 10,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p10_the-third-warning_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'The Third Warning',
@@ -380,6 +390,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 11,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p11_the-last-honoured-death_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'The Last Honoured Death',
@@ -421,6 +432,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 12,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p12_a-ping-argues-for-the-road_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'A\'ping Argues for the Road',
@@ -462,6 +474,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 13,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p13_the-council-counts-guardians_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'The Council Counts Guardians',
@@ -503,6 +516,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 14,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p14_the-kitchen-guardian-refuses_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'The Kitchen Guardian Refuses',
@@ -538,6 +552,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 15,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p15_a-jiao-shows-the-notebook_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'A\'jiao Shows the Notebook',
@@ -573,6 +588,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 16,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p16_the-fire-carries-them_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'The Fire Carries Them',
@@ -614,6 +630,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 17,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p17_a-jiao-and-a-ping-at-the-edge_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'A\'jiao and A\'ping at the Edge',
@@ -655,6 +672,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 18,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p18_tapping-the-chest-jar_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'Tapping the Chest Jar',
@@ -696,6 +714,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 19,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p19_elder-chen-at-night-again_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'Elder Chen at Night Again',
@@ -737,6 +756,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 20,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p20_the-village-notices_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'The Village Notices',
@@ -772,6 +792,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 21,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p21_headman-zhou-counts-the-grain_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'Headman Zhou Counts the Grain',
@@ -813,6 +834,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 22,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p22_huitu-s-tablet_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'Huitu\'s Tablet',
@@ -848,6 +870,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 23,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p23_a-jiao-reads-the-warning-aloud_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'A\'jiao Reads the Warning Aloud',
@@ -889,6 +912,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 24,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p24_kiln-lung_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'Kiln-Lung',
@@ -924,6 +948,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 25,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p25_a-jiao-tells-a-ping-everything_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'A\'jiao Tells A\'ping Everything',
@@ -965,6 +990,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 26,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p26_the-argument_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'The Argument',
@@ -1006,6 +1032,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 27,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p27_the-council-declares-it-spoiled_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'The Council Declares It Spoiled',
@@ -1041,6 +1068,7 @@ export const VOL_02_PAGES = [
   },
   {
     pageNumber: 28,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol02_p28_riders-on-the-ridge_1796174931.jpg',
     chapterNumber: 2,
     chapterTitle: 'Clay From the Wrong Ground',
     title: 'Riders on the Ridge',

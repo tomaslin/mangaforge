@@ -18,6 +18,7 @@ export const VOL_04_PAGES = [
     aspectRatio: '16:9',
     crowdDensity: 'moderate-street',
     charactersPresent: ['madame_hong', 'gao', 'yin', 'old_six', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p01_siege_lines_close_1796184211237.jpg',
     narration: ['The siege had been going for nine days. The house was still standing. That was the only thing anyone in it could say for certain.'],
     panels: [
       {
@@ -46,6 +47,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p02_bronze_horses_1796184278091.jpg',
     narration: ['The cavalry came at dawn, the way cavalry always comes at dawn. Only the horses were wrong.'],
     panels: [
       {
@@ -88,6 +90,7 @@ export const VOL_04_PAGES = [
     layout: 'cinematic-3',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['white_general', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p03_crossbows_speak_1796184332129.jpg',
     narration: ['The crossbows were built the way other armies build cathedrals. They fired like one too — slow, certain, and impossible to argue with.'],
     panels: [
       {
@@ -124,6 +127,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-5',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p04_figures_move_wrong_1796184211241.jpg',
     narration: ['Then the general sent in the figures. They did not run. They did not hurry. They walked, and the walking was the worst part.'],
     panels: [
       {
@@ -165,6 +169,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-4',
     crowdDensity: 'packed-arena',
     charactersPresent: ['a_fang', 'sister_mei', 'doctor_luo', 'old_six', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p05_house_remakes_itself_1796184419122.jpg',
     narration: ['The house had been a pleasure house for forty years. It took the staff three days to forget that, and one morning to remember what the building was underneath.'],
     panels: [
       {
@@ -205,6 +210,7 @@ export const VOL_04_PAGES = [
     layout: 'split-wide',
     crowdDensity: 'moderate-street',
     charactersPresent: ['gao', 'old_six', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p06_what_house_saved_1796184535343.jpg',
     narration: ['The house had been collecting weapons for forty years, the way a miser collects coins. Nobody had ever asked why. Now everybody knew.'],
     panels: [
       {
@@ -245,6 +251,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-3',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['madame_hong', 'old_six', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p07_hands_breadth_1796184479300.jpg',
     narration: ['The reservoir mark was the story\'s clock, and the clock had nearly run out. A hand\'s breadth of water stood between the house and thirst.'],
     panels: [
       {
@@ -279,6 +286,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-4',
     crowdDensity: 'packed-arena',
     charactersPresent: ['doctor_luo', 'sister_mei', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p08_triage_1796184419125.jpg',
     narration: ['Doctor Luo had a rule, and she had never written it down. In a siege, a surgeon does not save the dying. She saves the useful.'],
     panels: [
       {
@@ -319,6 +327,7 @@ export const VOL_04_PAGES = [
     layout: 'cinematic-3',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['madame_hong', 'gao', 'white_general', 'lan', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p09_the_exchange_1796184677725.jpg',
     narration: ['Madame Hong had survived three regimes by never believing any of them. She walked out to negotiate anyway, because a house that refuses to talk is a house that has already lost.'],
     panels: [
       {
@@ -356,6 +365,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['madame_hong', 'gao', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p10_does_not_bleed_1796184677733.jpg',
     narration: ['The exchange was a lie, the way all of the general\'s terms were lies. Madame Hong had known that before she walked out. She walked out anyway.'],
     panels: [
       {
@@ -397,6 +407,7 @@ export const VOL_04_PAGES = [
     layout: 'split-wide',
     crowdDensity: 'isolated',
     charactersPresent: ['gao', 'tie_ji'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p11_iron_spine_1796184629076.jpg',
     narration: ['Tie Ji had been an executioner beside Gao, in the second regime, before the regime fell and they chose different houses. He came through the tunnels because he knew the tunnels. Gao had counted on that.'],
     panels: [
       {
@@ -438,6 +449,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-5',
     crowdDensity: 'isolated',
     charactersPresent: ['gao', 'tie_ji'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p12_two_executioners_1796184629082.jpg',
     narration: ['They had learned the same trade from the same masters. That meant neither of them could surprise the other — only outlast him, or out-cheat him.'],
     panels: [
       {
@@ -522,6 +534,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-3',
     crowdDensity: 'isolated',
     charactersPresent: ['gao', 'yin'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p14_cost_counted_1796184755238.jpg',
     narration: ['Gao sat in the dark corridor for a long time. His hands did not shake. That was worse than shaking, and he knew it.'],
     panels: [
       {
@@ -559,6 +572,7 @@ export const VOL_04_PAGES = [
     layout: 'strip-4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['little_brick', 'old_six', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p15_little_brick_runs_1796184755242.jpg',
     narration: ['The house had couriers, but the couriers could not walk the desert anymore. So the house used a kitchen boy, because a kitchen boy is small, and the tunnels are smaller.'],
     panels: [
       {
@@ -599,6 +613,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-4',
     crowdDensity: 'isolated',
     charactersPresent: ['little_brick', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p16_message_without_him_1796184755245.jpg',
     narration: ['Little Brick died in the tunnels, carrying a message he never read, for a house that had sent a boy to do a soldier\'s work. The house wrote his name in the ledger. The ledger did not apologise.'],
     panels: [
       {
@@ -639,6 +654,7 @@ export const VOL_04_PAGES = [
     layout: 'cinematic-3',
     crowdDensity: 'moderate-street',
     charactersPresent: ['yin', 'a_fang', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p17_yin_takes_wall_1796184903962.jpg',
     narration: ['Yin had never been taught to fight. She had watched, and listened, and remembered — and on the wall, that was almost enough. Almost.'],
     panels: [
       {
@@ -674,6 +690,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-3',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['yin', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p18_does_not_feel_better_1796184903965.jpg',
     narration: ['She had imagined killing her father\'s killer for two years. She had not imagined killing a wounded boy who was already dying, and finding nothing in it at all.'],
     panels: [
       {
@@ -708,6 +725,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-4',
     crowdDensity: 'isolated',
     charactersPresent: ['old_six', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p19_what_old_six_found_1796184853539.jpg',
     narration: ['Old Six had tended the shrine of the ancient installation when he was still a monk, before the army took it. He remembered the flood controls. He had spent forty years hoping he would never need to.'],
     panels: [
       {
@@ -748,6 +766,7 @@ export const VOL_04_PAGES = [
     layout: 'split-wide',
     crowdDensity: 'isolated',
     charactersPresent: ['old_six', 'madame_hong'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p20_tells_her_anyway_1796184903968.jpg',
     narration: ['Old Six had kept information from the house before, for years, because information is only valuable until you give it away. This time he gave it away. That was the measure of how bad things had become.'],
     panels: [
       {
@@ -788,6 +807,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-3',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['white_general', 'lan', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p21_general_watches_1796184976014.jpg',
     narration: ['The general was not a sadist. He was a clerk of extermination, which was worse. He watched the house through a spyglass, and he filed a report about it afterwards.'],
     panels: [
       {
@@ -822,6 +842,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-5',
     crowdDensity: 'packed-arena',
     charactersPresent: ['old_six', 'sister_mei', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p22_kitchen_fights_1796184976019.jpg',
     narration: ['The kitchen had always been where the house heard everything. In the siege, it became where the house made everything — including its own ending, one jar of oil at a time.'],
     panels: [
       {
@@ -864,6 +885,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['sister_mei', 'doctor_luo', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p23_bathhouse_holds_1796184976023.jpg',
     narration: ['Sister Mei had kept the baths for twenty years. She kept the wounded the same way — by deciding who belonged in her rooms, and who did not, and never explaining herself twice.'],
     panels: [
       {
@@ -907,6 +929,7 @@ export const VOL_04_PAGES = [
     layout: 'cinematic-3',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['a_fang', 'courier_shan', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p24_rooms_see_everything_1796184976027.jpg',
     narration: ['A-Fang had run the private rooms for fifteen years, and she knew every client\'s weakness. In the siege, she learned the rooms had weaknesses too — and she used them the same way.'],
     panels: [
       {
@@ -944,6 +967,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-4',
     crowdDensity: 'packed-arena',
     charactersPresent: ['madame_hong', 'doctor_luo', 'old_six', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p25_night_house_counted_1796185269436.jpg',
     narration: ['At night the house counted. It counted the dead, the wounded, the water, the shot, and the days left — and the numbers got smaller every night, and nobody in the house pretended otherwise.'],
     panels: [
       {
@@ -984,6 +1008,7 @@ export const VOL_04_PAGES = [
     layout: 'strip-4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['old_six', 'sister_mei', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p26_water_runs_short_1796185313172.jpg',
     narration: ['The reservoir had been the house\'s clock, and now it was its argument. When the water runs short, a house stops arguing about the enemy and starts arguing about itself.'],
     panels: [
       {
@@ -1027,6 +1052,7 @@ export const VOL_04_PAGES = [
     layout: 'grid-3',
     crowdDensity: 'isolated',
     charactersPresent: ['madame_hong', 'old_six'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p27_choice_not_tonight_1796185269441.jpg',
     narration: ['Madame Hong had survived three regimes by never once believing any of them. The flood was not a regime. It was a choice — and she had never been slower to make one.'],
     panels: [
       {
@@ -1061,6 +1087,7 @@ export const VOL_04_PAGES = [
     layout: 'cinematic-3',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['madame_hong', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol04_p28_winched_back_morning_1796185269445.jpg',
     narration: ['The house had fought for nine days, and it had lost a boy, and it had lost its water, and it had not lost itself. Not yet. The morning would decide the rest.'],
     panels: [
       {

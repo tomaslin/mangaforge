@@ -6,6 +6,7 @@
 export const VOL_05_PAGES = [
   {
     pageNumber: 1,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p01_the-village-at-dawn_1796174918.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'The Village at Dawn',
@@ -35,6 +36,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 2,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p02_elder-chen-breaks_1796174918.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'Elder Chen Breaks',
@@ -76,6 +78,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 3,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p03_granny-wu-carves-the-first-name_1796174918.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'Granny Wu Carves the First Name',
@@ -111,6 +114,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 4,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p04_a-jiao-reads-the-sixty-seven-names_1796174918.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'A\'jiao Reads the Sixty-Seven Names',
@@ -146,6 +150,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 5,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p05_the-tablets-go-on-the-wall_1796174997.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'The Tablets Go on the Wall',
@@ -187,6 +192,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 6,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p06_the-lullaby-stops_1796174997.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'The Lullaby Stops',
@@ -228,6 +234,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 7,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p07_the-field-guardian-turns_1796174997.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'The Field Guardian Turns',
@@ -269,6 +276,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 8,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p08_the-choice_1796174997.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'The Choice',
@@ -304,6 +312,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 9,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p09_the-field-guardian-chooses-release_1796175072.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'The Field Guardian Chooses Release',
@@ -345,6 +354,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 10,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p10_the-field-guardian-is-released_1796175072.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'The Field Guardian Is Released',
@@ -380,6 +390,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 11,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p11_the-hall-keeper-is-released-last_1796175072.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'The Hall Keeper Is Released Last',
@@ -421,6 +432,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 12,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p12_the-kitchen-guardian-chooses_1796175072.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'The Kitchen Guardian Chooses',
@@ -462,6 +474,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 13,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p13_a-jiao-fires-her-mother_1796175158.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'A\'jiao Fires Her Mother',
@@ -503,6 +516,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 14,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p14_master-shens-name-stays_1796175135.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'Master Shen\'s Name Stays',
@@ -538,6 +552,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 15,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p15_surveyor-lu-returns-to-collect_1796175135.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'Surveyor Lu Returns to Collect',
@@ -573,6 +588,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 16,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p16_lu-writes-it-down-and-leaves_1796175135.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'Lu Writes It Down and Leaves',
@@ -614,6 +630,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 17,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p17_the-well-guardian-stays_1796175318.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'The Well Guardian Stays',
@@ -655,6 +672,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 18,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p18_the-new-pot-steams_1796175219.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'The New Pot Steams',
@@ -696,6 +714,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 19,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p19_a-jiao-at-her-wheel_1796175219.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'A\'jiao at Her Wheel',
@@ -737,6 +756,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 20,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p20_two-names-side-by-side_1796175318.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'Two Names, Side by Side',
@@ -772,6 +792,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 21,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p21_the-kitchen-is-quiet_1796175370.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'The Kitchen Is Quiet',
@@ -813,6 +834,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 22,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p22_the-village-argues-about-the-new-law_1796175370.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'The Village Argues About the New Law',
@@ -848,6 +870,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 23,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p23_elder-chen-sweeps-the-hall_1796175370.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'Elder Chen Sweeps the Hall',
@@ -889,6 +912,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 24,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p24_a-ping-farms-alone_1796175370.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'A\'ping Farms Alone',
@@ -924,6 +948,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 25,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p25_granny-wu-carves-the-last-name_1796175436.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'Granny Wu Carves the Last Name',
@@ -965,6 +990,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 26,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p26_the-well-guardian-counts-the-last-name_1796175436.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'The Well Guardian Counts the Last Name',
@@ -1006,6 +1032,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 27,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p27_a-jiao-at-her-wheel-at-dusk_1796175436.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'A\'jiao at Her Wheel at Dusk',
@@ -1041,6 +1068,7 @@ export const VOL_05_PAGES = [
   },
   {
     pageNumber: 28,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol05_p28_the-kitchen-at-dusk_1796175436.jpg',
     chapterNumber: 5,
     chapterTitle: 'A Name Left on the Wall',
     title: 'The Kitchen at Dusk',

@@ -16,6 +16,7 @@ export const VOL_05_PAGES = [
     aspectRatio: '16:9',
     crowdDensity: 'isolated',
     charactersPresent: ['madame_hong'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p01_empty_reservoir_1796184232853.jpg',
     narration: ['The reservoir was empty. The ledger was open. The key was on the table. Madame Hong had made her decision before the sun came up.'],
     panels: [
       {
@@ -44,6 +45,7 @@ export const VOL_05_PAGES = [
     layout: 'grid-3',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['old_six', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p02_old_six_dice_1796184233102.jpg',
     narration: ['Old Six ate in the kitchen, as always. The kitchen heard everything, and he had spent sixty years making sure it heard him last.'],
     panels: [
       {
@@ -78,6 +80,7 @@ export const VOL_05_PAGES = [
     layout: 'cinematic-3',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['old_six', 'yin', 'gao'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p03_down_into_dark_1796184233353.jpg',
     narration: ['The tunnels under the house were older than the house. Old Six had hidden things in them for three regimes, for three different reasons. Now he was going down to open the oldest one.'],
     panels: [
       {
@@ -112,6 +115,7 @@ export const VOL_05_PAGES = [
     layout: 'grid-4',
     crowdDensity: 'isolated',
     charactersPresent: ['old_six', 'yin'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p04_machine_drowns_desert_1796184233524.jpg',
     narration: ['The installation was not a treasure vault. It was a machine for moving water, built for a war no one remembered. Old Six had tended its shrine when he was young, before the army took it.'],
     panels: [
       {
@@ -152,6 +156,7 @@ export const VOL_05_PAGES = [
     layout: 'split-wide',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['old_six', 'yin', 'gao'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p05_with_his_own_hands_1796184317985.jpg',
     narration: ['Old Six opened the floodgates with his own hands. He had done the arithmetic before anyone else, and he had told Madame Hong anyway, because she was the only person he trusted to make that choice.'],
     panels: [
       {
@@ -187,6 +192,7 @@ export const VOL_05_PAGES = [
     layout: 'grid-5',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['old_six', 'yin', 'gao'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p06_first_roar_1796184318170.jpg',
     narration: ['The gate locked open. The water did not pour. It rose, like something that had been waiting underground for a hundred years and had finally been given permission.'],
     panels: [
       {
@@ -230,6 +236,7 @@ export const VOL_05_PAGES = [
     aspectRatio: '16:9',
     crowdDensity: 'moderate-street',
     charactersPresent: ['white_general', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p07_black_water_1796184318332.jpg',
     narration: ['The desert had been thirsty for a hundred years. It drank all at once, and it did not ask who owned the water.'],
     panels: [
       {
@@ -259,6 +266,7 @@ export const VOL_05_PAGES = [
     layout: 'grid-4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['white_general', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p08_cavalry_drowns_1796184318495.jpg',
     narration: ['The cavalry were bronze and lacquer, articulated legs and silk reins, built to cross a desert. No one had built them to swim in one.'],
     panels: [
       {
@@ -299,6 +307,7 @@ export const VOL_05_PAGES = [
     layout: 'cinematic-3',
     crowdDensity: 'moderate-street',
     charactersPresent: ['white_general', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p09_crossbows_fall_1796184400107.jpg',
     narration: ['The siege crossbows were built the way other armies build cathedrals — winched, crewed, enormous. The water took them the way water takes cathedrals. Slowly, and then all at once.'],
     panels: [
       {
@@ -335,6 +344,7 @@ export const VOL_05_PAGES = [
     layout: 'grid-3',
     crowdDensity: 'moderate-street',
     charactersPresent: ['a_fang', 'sister_mei', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p10_kitchen_goes_first_1796184400285.jpg',
     narration: ['The water came up through the floors, not over the walls. The kitchen went first, the way Old Six said it would. The kitchen always went first.'],
     panels: [
       {
@@ -409,6 +419,7 @@ export const VOL_05_PAGES = [
     layout: 'grid-4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['madame_hong', 'gao', 'yin'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p12_she_will_not_leave_1796184400539.jpg',
     narration: ['They found her where she had been since dawn: upright, unhurried, the ledger closed, the jade ring turning on her finger. She had already said goodbye to the house. She was only waiting for them to hear it.'],
     panels: [
       {
@@ -449,6 +460,7 @@ export const VOL_05_PAGES = [
     layout: 'cinematic-3',
     crowdDensity: 'isolated',
     charactersPresent: ['madame_hong'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p13_her_own_room_1796184488791.jpg',
     narration: ['She died on her own terms, in her own room, with the ledger closed. Not as a martyr. As a refusal: the house would not be taken from her, because she would not leave it.'],
     panels: [
       {
@@ -483,6 +495,7 @@ export const VOL_05_PAGES = [
     layout: 'split-wide',
     crowdDensity: 'isolated',
     charactersPresent: ['minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p14_red_silk_black_water_1796184488984.jpg',
     narration: ['The house drowned the way it had lived: lit, beautiful, and refusing to hurry. Red silk floated on black water. The lantern stayed lit until the water took it.'],
     panels: [
       {
@@ -518,6 +531,7 @@ export const VOL_05_PAGES = [
     layout: 'grid-5',
     crowdDensity: 'moderate-street',
     charactersPresent: ['gao', 'yin', 'doctor_luo', 'a_fang', 'sister_mei', 'courier_shan', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p15_carried_out_1796184489136.jpg',
     narration: ['Gao carried Yin out of the flood and did not look back at the house. He had already grieved it, in advance, the way executioners grieve.'],
     panels: [
       {
@@ -559,6 +573,7 @@ export const VOL_05_PAGES = [
     layout: 'cinematic-3',
     crowdDensity: 'moderate-street',
     charactersPresent: ['gao', 'yin', 'doctor_luo', 'a_fang', 'sister_mei', 'courier_shan', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p16_what_can_be_carried_1796184489286.jpg',
     narration: ['They carried out what could be carried. A surgeon tools. A ledger. A lantern. The house was gone, but the things that made it a house were standing on the dunes, wet, filthy, and alive.'],
     panels: [
       {
@@ -593,6 +608,7 @@ export const VOL_05_PAGES = [
     layout: 'grid-4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['white_general', 'lan', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p17_general_watches_1796184576161.jpg',
     narration: ['The general survived. The story denied him even the neatness of dying. He stood on high ground and watched the water take his army, and he filed it in his head the way he filed everything: a report, written later.'],
     panels: [
       {
@@ -633,6 +649,7 @@ export const VOL_05_PAGES = [
     layout: 'grid-3',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['lan', 'white_general'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p18_nowhere_left_to_report_1796184576501.jpg',
     narration: ['Lan stood beside the general and watched the flood take the house she had reported on for years. Her mother was in that house. Her husband army was under that water. She had nowhere left to report to.'],
     panels: [
       {
@@ -667,6 +684,7 @@ export const VOL_05_PAGES = [
     layout: 'split-wide',
     crowdDensity: 'moderate-street',
     charactersPresent: ['minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p19_first_well_1796184576860.jpg',
     narration: ['The settlements had been waiting for the house to save them, or to fail them. The water did not ask. It came up through the old canals and into the wells, and the wells began to fill.'],
     panels: [
       {
@@ -701,6 +719,7 @@ export const VOL_05_PAGES = [
     layout: 'grid-4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p20_they_drink_1796184577062.jpg',
     narration: ['The desert got water. The settlements got water. And different factions immediately began fighting over what remained, because water is the plot, and the plot does not end when the house does.'],
     panels: [
       {
@@ -741,6 +760,7 @@ export const VOL_05_PAGES = [
     layout: 'cinematic-3',
     crowdDensity: 'isolated',
     charactersPresent: ['minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p21_what_water_left_1796184738049.jpg',
     narration: ['When the water went down, it left silt, wreckage, and a desert that had been rearranged. The camp was gone. The crossbows were gone. The house was gone. The water stayed.'],
     panels: [
       {
@@ -775,6 +795,7 @@ export const VOL_05_PAGES = [
     layout: 'grid-3',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['gao', 'yin', 'doctor_luo', 'a_fang', 'sister_mei', 'courier_shan', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p22_night_after_1796184738252.jpg',
     narration: ['That night they camped on the dunes and did not light a fire. The house had been the only warm light for kilometres, and now there was no light at all, except the stars, which had never once kept anyone warm.'],
     panels: [
       {
@@ -809,6 +830,7 @@ export const VOL_05_PAGES = [
     layout: 'strip-4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['gao', 'yin', 'doctor_luo', 'a_fang', 'sister_mei', 'courier_shan', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p23_road_to_small_town_1796184738496.jpg',
     narration: ['They walked the caravan road to a small town, and the road ran to the horizon, and they were small against it. A house on foot, carrying itself in bundles, looking for a door to hang a lantern over.'],
     panels: [
       {
@@ -849,6 +871,7 @@ export const VOL_05_PAGES = [
     layout: 'grid-4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['yin', 'gao', 'doctor_luo', 'a_fang', 'sister_mei', 'courier_shan', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p24_smaller_door_1796184738643.jpg',
     narration: ['The new house was smaller, poorer, and less magnificent. It had one room for guests, one room for the ledger, and one door. One door was enough. A door is where a lantern goes.'],
     panels: [
       {
@@ -889,6 +912,7 @@ export const VOL_05_PAGES = [
     layout: 'cinematic-3',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['yin', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p25_house_listens_1796184831141.jpg',
     narration: ['Inside, Yin poured wine for a traveller and listened. Because the house listens, even when it is small, even when it is poor, even when it has lost everything else.'],
     panels: [
       {
@@ -923,6 +947,7 @@ export const VOL_05_PAGES = [
     layout: 'grid-3',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['yin', 'sister_mei'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p26_fresh_line_new_wall_1796184831303.jpg',
     narration: ['The reservoir mark, in the new house, was a fresh line on a new wall. It was full. Water is not a metaphor here. Water is the plot, and the plot had come home.'],
     panels: [
       {
@@ -957,6 +982,7 @@ export const VOL_05_PAGES = [
     layout: 'split-wide',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['white_general', 'lan', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p27_he_walks_away_1796184831465.jpg',
     narration: ['The general walked away with a smaller army, to a drier desert. He was correct about the water and wrong about the house, and the desert did not care about either.'],
     panels: [
       {
@@ -992,6 +1018,7 @@ export const VOL_05_PAGES = [
     aspectRatio: '16:9',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['yin', 'gao', 'doctor_luo', 'a_fang', 'sister_mei', 'courier_shan', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol05_p28_water_at_last_1796184831576.jpg',
     narration: ['The new house stood at dusk, small against the desert, its one red lantern lit. Inside, Yin poured wine for a traveller and listened. The reservoir mark on the new wall was full. Water, at last.'],
     panels: [
       {

@@ -17,6 +17,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '16:9',
     crowdDensity: 'moderate-street',
     charactersPresent: ['madame_hong', 'gao', 'yin', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p01_a_city_with_one_door_1796184237372.jpg',
     narration: ['The Red Lantern was not a house. It was a city that had learned to fit behind one door.'],
     panels: [
       {
@@ -46,6 +47,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['yin', 'old_six', 'a_fang', 'little_brick', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p02_morning_in_the_house_1796184237372.jpg',
     narration: ['Before the guests woke, the house was already working. Everyone had a job. Everyone had a debt. Everyone had a plan for both.'],
     panels: [
       {
@@ -87,6 +89,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['yin', 'sister_mei', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p03_the_reservoir_mark_1796184237372.jpg',
     narration: ['Two-thirds full. The mark on the wall did not lie, and nobody in the house pretended it did.'],
     panels: [
       {
@@ -122,6 +125,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['a_fang', 'yin', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p04_afang_assigns_the_rooms_1796184255641.jpg',
     narration: ['A-Fang knew every room the way a general knows ground. Which window saw the road. Which screen hid a listening point. Which client was afraid of the dark.'],
     panels: [
       {
@@ -161,6 +165,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['yin', 'a_fang', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p05_what_the_rooms_hear_1796184416985.jpg',
     narration: ['Nobody notices an attendant. That was the house’s best weapon, and Yin was learning to aim it.'],
     panels: [
       {
@@ -202,6 +207,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['yin', 'old_six', 'little_brick', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p06_yin_asks_the_kitchen_1796184362176.jpg',
     narration: ['The kitchen hears everything, because everyone eats and everyone talks while they eat. Yin went to the kitchen first.'],
     panels: [
       {
@@ -243,6 +249,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['yin', 'madame_hong'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p07_the_lie_by_omission_1796184416985.jpg',
     narration: ['Madame Hong did not lie to Yin. She simply stopped the story one sentence before the truth.'],
     panels: [
       {
@@ -281,6 +288,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['gao', 'white_general', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p08_the_generals_messenger_1796184455105.jpg',
     narration: ['The general did not send soldiers this time. He sent a letter, a promise, and a man too polite to carry a weapon.'],
     panels: [
       {
@@ -322,6 +330,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['gao', 'yin', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p09_three_pages_of_silence_1796184536059.jpg',
     narration: ['Gao did not answer. Not that day. Not the next. Silence was the only honest thing he had ever owned, and he spent it carefully.'],
     panels: [
       {
@@ -363,6 +372,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['gao', 'madame_hong'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p10_what_gao_keeps_1796184536059.jpg',
     narration: ['He did not take the offer. He also did not report it. He kept it, the way he keeps everything, in case it becomes useful.'],
     panels: [
       {
@@ -398,6 +408,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['old_six'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p11_below_the_kitchen_1796184536059.jpg',
     narration: ['Old Six knew every tunnel in the house, because he had hidden most of them. That night, the tunnels showed him something he had not hidden.'],
     panels: [
       {
@@ -433,6 +444,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['old_six'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p12_the_shrine_he_used_to_tend_1796184536059.jpg',
     narration: ['He had been a monk once, before the army took the shrine. He had never told the house that. The shrine remembered him anyway.'],
     panels: [
       {
@@ -474,6 +486,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['old_six', 'yin', 'little_brick'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p13_information_is_only_valuable_1796185130047.jpg',
     narration: ['Old Six told no one. Information is only valuable until you give it away, and he had not decided what it was worth yet.'],
     panels: [
       {
@@ -515,6 +528,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['doctor_luo', 'gao', 'sister_mei', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p14_the_prisoner_1796184610065.jpg',
     narration: ['The house took a prisoner the way it took everything else: without asking, and without a plan for what to do with him.'],
     panels: [
       {
@@ -556,6 +570,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['doctor_luo', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p15_under_the_knife_1796184645550.jpg',
     narration: ['Doctor Luo did not ask him questions. She asked his body questions, and his body answered while he was too hurt to lie well.'],
     panels: [
       {
@@ -598,6 +613,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['doctor_luo', 'madame_hong'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p16_doctor_luo_charges_the_house_1796184610065.jpg',
     narration: ['Doctor Luo charged the rich double, the poor in favours, and the house in silence. This time she charged all three.'],
     panels: [
       {
@@ -637,6 +653,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['little_brick', 'old_six', 'courier_shan'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p17_little_bricks_first_message_1796184721264.jpg',
     narration: ['Little Brick had scrubbed pots for two years. That night, the house finally gave him something worth carrying.'],
     panels: [
       {
@@ -672,6 +689,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['little_brick', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p18_through_the_dark_1796184721264.jpg',
     narration: ['The tunnels were the house’s second set of roads, and that night they belonged to a kitchen boy with a lamp.'],
     panels: [
       {
@@ -714,6 +732,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['courier_shan', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p19_courier_shan_carries_both_sides_1796184754078.jpg',
     narration: ['Courier Shan carried the house’s letters and the general’s letters, for both sides, for a fee. On Huangsha, that was not treason. That was a trade.'],
     panels: [
       {
@@ -755,6 +774,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['sister_mei', 'yin', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p20_sister_mei_chooses_her_side_1796184721264.jpg',
     narration: ['Sister Mei did not choose the house. She chose the baths, and the people in them, and the house happened to be standing around both.'],
     panels: [
       {
@@ -793,6 +813,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['a_fang', 'yin'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p21_afang_counts_her_debts_1796184823795.jpg',
     narration: ['A-Fang kept two ledgers in her head: what the house was owed, and what the house owed. The second one was longer, and she never forgot a line of it.'],
     panels: [
       {
@@ -831,6 +852,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['yin', 'madame_hong', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p22_yin_reads_the_ledger_1796184823795.jpg',
     narration: ['The ledger did not lie. That was the problem. It told the truth in Madame Hong’s hand, and the truth had her father’s name in it.'],
     panels: [
       {
@@ -872,6 +894,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['yin', 'old_six'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p23_the_maps_second_copy_1796184823795.jpg',
     narration: ['The pieces fit too well to be a coincidence. Her father had drawn the map. Madame Hong had helped him hide it. And the house had kept a copy.'],
     panels: [
       {
@@ -913,6 +936,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['yin', 'a_fang', 'sister_mei', 'courier_shan', 'little_brick', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p24_the_staff_take_sides_1796184912114.jpg',
     narration: ['The house did not split into two sides. It split into a dozen, and every one of them ate in the same kitchen.'],
     panels: [
       {
@@ -954,6 +978,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['yin', 'little_brick'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p25_where_the_house_hides_things_1796185015780.jpg',
     narration: ['Every room in the house had a second room behind it. Yin had served wine in all of them. Now she opened them.'],
     panels: [
       {
@@ -995,6 +1020,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['yin', 'little_brick'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p26_wrapped_in_oilcloth_1796185015780.jpg',
     narration: ['It was heavier than it looked. Everything her father had ever been, wrapped in oilcloth, hidden behind a wall in a room where men paid to forget.'],
     panels: [
       {
@@ -1030,6 +1056,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['yin'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p27_the_knot_1796185015780.jpg',
     narration: ['She untied the knot slowly, the way you open a letter you have already read in your head a hundred times.'],
     panels: [
       {
@@ -1066,6 +1093,7 @@ export const VOL_02_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['yin', 'madame_hong'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol02_p28_the_red_cord_1796185015780.jpg',
     narration: ['The red cord was Madame Hong’s. The blade was her father’s. She understood, at once, that Madame Hong had known him, and kept his blade, and never told her.'],
     panels: [
       {

@@ -773,7 +773,7 @@ The council fractures. Elder Chen breaks: he helps A'jiao carve the unmarked dea
   at the field edge: physical, consequential, and slow), house-look
   page craft (§5b — no page furniture, panels bleed to edge, varied
   panel shapes, dense ink, narration woven in parchment boxes, SFX
-  as brushed glyphs), eye-gate (§8), prompt compilation (§9), batch
+  as small abstract ink marks only, never a glyph), eye-gate (§8), prompt compilation (§9), batch
   cap 4/round (§10), incorporation (§11).
 - **Story-specific overrides:**
   - Palette: clay ochre-grey / moss green / paper-cream / lacquer

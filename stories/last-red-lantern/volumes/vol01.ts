@@ -16,6 +16,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '16:9',
     crowdDensity: 'isolated',
     charactersPresent: ['chen_huo', 'courier_shan', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p01_lit_house_1796183513457.jpg',
     narration: ['Huangsha. The moon the kingdom mined until there was nothing left to take — and the one house that still kept the lights on.'],
     panels: [
       {
@@ -45,6 +46,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['chen_huo', 'courier_shan', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p02_wounded_man_1796183513689.jpg',
     narration: ['The caravan came in at dusk, four wagons and eleven people, and one of them was already dying.'],
     panels: [
       {
@@ -86,6 +88,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['madame_hong', 'gao', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p03_house_beside_water_1796183513852.jpg',
     narration: ['The Red Lantern. A pleasure house built like a fortress, a fortress run like a market, beside the last water on the moon.'],
     panels: [
       {
@@ -121,6 +124,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'packed-arena',
     charactersPresent: ['a_fang', 'sister_mei', 'little_brick', 'courier_shan', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p04_small_city_1796183514022.jpg',
     narration: ['The house was a small city, and like any city it ran on people who owed it something.'],
     panels: [
       {
@@ -162,6 +166,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['old_six', 'little_brick', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p05_kitchen_hears_1796183592842.jpg',
     narration: ['The kitchen heard everything, because everyone eats, and everyone talks while they eat.'],
     panels: [
       {
@@ -203,6 +208,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['doctor_luo', 'chen_huo', 'sister_mei'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p06_doctor_luo_1796183593159.jpg',
     narration: ['Doctor Luo did not ask who had hurt him. She asked what he could pay, and how long he needed to live.'],
     panels: [
       {
@@ -238,6 +244,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['chen_huo', 'doctor_luo', 'yin'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p07_he_dies_1796183639847.jpg',
     narration: ['He died at midnight, mid-sentence, with his hand on the chest. The house had taken in a dying man and kept his secret.'],
     panels: [
       {
@@ -273,6 +280,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['yin', 'a_fang', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p08_yin_pours_1796183640155.jpg',
     narration: ['Yin poured wine, listened, and remembered everything. Paper can be taken. A memory cannot, unless you sell it.'],
     panels: [
       {
@@ -314,6 +322,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['madame_hong', 'old_six', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p09_ledger_1796183705442.jpg',
     narration: ['Madame Hong kept two ledgers. One the house could see. One only she could read.'],
     panels: [
       {
@@ -358,6 +367,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['madame_hong', 'gao', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p10_soldiers_gate_1796183705699.jpg',
     narration: ['They came a few hours later, as the house knew they would. Soldiers do not hurry. They arrive.',
     ],
     panels: [
@@ -400,6 +410,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'packed-arena',
     charactersPresent: ['a_fang', 'yin', 'gao', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p11_no_weapons_1796183768642.jpg',
     narration: ['The rules of the house were simple. No weapons drawn inside. No killing staff. The soldiers broke the first before they had finished their tea.'],
     panels: [
       {
@@ -435,6 +446,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['madame_hong', 'gao', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p12_refuses_1796183706104.jpg',
     narration: ['Madame Hong never raised her voice. The house went quiet when she stopped speaking.'],
     panels: [
       {
@@ -473,6 +485,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['gao', 'madame_hong', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p13_takes_weapons_1796183768899.jpg',
     narration: ['Gao did not hurry. A man who has removed weapons for a living knows that haste is how men get killed.'],
     panels: [
       {
@@ -515,6 +528,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['gao', 'madame_hong', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p14_thrown_desert_1796183769195.jpg',
     narration: ['He threw them into the desert, one by one, the way you throw out men who have mistaken a house for a barracks.'],
     panels: [
       {
@@ -557,6 +571,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['yin', 'a_fang', 'sister_mei', 'little_brick', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p15_house_watches_1796183769345.jpg',
     narration: ['The house watched them go, and everyone in it understood the same thing at the same time. There would be a price.'],
     panels: [
       {
@@ -598,6 +613,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['old_six', 'little_brick', 'madame_hong'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p16_chest_downstairs_1796183832177.jpg',
     narration: ['Old Six knew every place the house hides things, because he hid most of them, during three regimes, for three different reasons.'],
     panels: [
       {
@@ -633,6 +649,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['old_six', 'madame_hong', 'yin'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p17_opens_chest_1796183832381.jpg',
     narration: ['It was not gold. Gold would have been simple. Gold the house could have spent, and forgotten.'],
     panels: [
       {
@@ -669,6 +686,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['old_six', 'madame_hong', 'yin'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p18_map_under_desert_1796183832566.jpg',
     narration: ['Beneath the desert ran a river no one could see. Canals, cisterns, pumps, floodgates — a machine for moving water, built for a war no one remembered.'],
     panels: [
       {
@@ -710,6 +728,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['madame_hong', 'old_six', 'gao'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p19_genuine_1796183891103.jpg',
     narration: ['Madame Hong knew the map was genuine the way she knew a lying guest: by the weight of it, and by what it cost to carry.'],
     panels: [
       {
@@ -748,6 +767,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['madame_hong', 'old_six'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p20_decides_keep_1796183891312.jpg',
     narration: ['She decided in a single breath, the way she had decided everything that kept her alive through three regimes.'],
     panels: [
       {
@@ -783,6 +803,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['sister_mei', 'madame_hong', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p21_three_quarters_1796184020387.jpg',
     narration: ['Water is not a metaphor here. It is a mark on a wall, and the mark was three-quarters full.'],
     panels: [
       {
@@ -824,6 +845,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'packed-arena',
     charactersPresent: ['old_six', 'courier_shan', 'a_fang', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p22_house_at_work_1796183891462.jpg',
     narration: ['The house did not sell water. It sold the right to keep drinking it, one night at a time, under rules it wrote itself.'],
     panels: [
       {
@@ -865,6 +887,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['yin', 'madame_hong', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p23_yin_notices_1796183948665.jpg',
     narration: ['Yin noticed what Madame Hong kept close, and what she kept quiet. Nobody notices an attendant. That was the whole of her trade.'],
     panels: [
       {
@@ -900,6 +923,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['doctor_luo', 'sister_mei', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p24_charges_house_1796183949076.jpg',
     narration: ['Doctor Luo charged the rich double, the poor in favours, and the house in silence. The house paid, because it had no other surgeon.'],
     panels: [
       {
@@ -941,6 +965,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'moderate-street',
     charactersPresent: ['white_general', 'minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p25_general_waits_1796183949465.jpg',
     narration: ['The general did not retaliate at once. He waited. On Huangsha, waiting is a weapon, and he knew how to use it.'],
     panels: [
       {
@@ -982,6 +1007,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'sparse-patrons',
     charactersPresent: ['madame_hong', 'gao', 'old_six'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p26_counts_debts_1796184020865.jpg',
     narration: ['The house owed more than it was owed. Every favour was a debt, and every debt would be collected, usually at the worst possible moment.'],
     panels: [
       {
@@ -1023,6 +1049,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['minor_cast'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p27_rider_horizon_1796184021125.jpg',
     narration: ['On the horizon, a rider watched the house. He did not approach. He did not need to. The house was lit, and light can be seen for kilometres.'],
     panels: [
       {
@@ -1058,6 +1085,7 @@ export const VOL_01_PAGES = [
     aspectRatio: '3:4',
     crowdDensity: 'isolated',
     charactersPresent: ['madame_hong', 'yin'],
+    referenceImage: '/stories/last-red-lantern/assets/images/lantern_vol01_p28_lantern_lit_1796184021421.jpg',
     narration: ['The reservoir mark was three-quarters full. The lantern over the door was lit. The house stood, for tonight, and tonight was enough.'],
     panels: [
       {

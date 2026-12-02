@@ -354,6 +354,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 10,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p10_the-kiln-fires-at-night_1796174593.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'The Kiln Fires at Night',
@@ -431,6 +432,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 12,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p12_a-ping-tries-to-lead-it-back_1796174532.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'A\'ping Tries to Lead It Back',
@@ -472,6 +474,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 13,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p13_a-ping-tells-a-jiao_1796174532.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'A\'ping Tells A\'jiao',
@@ -513,6 +516,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 14,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p14_a-dish-the-house-never-ate_1796174532.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'A Dish the House Never Ate',
@@ -548,6 +552,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 15,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p15_another-childs-name_1796174593.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'Another Child\'s Name',
@@ -583,6 +588,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 16,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p16_master-shen-oils-the-guardian_1796174593.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'Master Shen Oils the Guardian',
@@ -624,6 +630,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 17,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p17_elder-chen-moves-the-tablet-back_1796174593.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'Elder Chen Moves the Tablet Back',
@@ -665,6 +672,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 18,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p18_the-well-guardian-counts-again_1796174651.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'The Well Guardian Counts Again',
@@ -706,6 +714,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 19,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p19_ask-me-when-you-are-ready_1796174651.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'Ask Me When You Are Ready',
@@ -747,6 +756,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 20,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p20_the-old-pit-is-empty_1796174651.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'The Old Pit Is Empty',
@@ -782,6 +792,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 21,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p21_dinner-in-the-shen-house_1796174651.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'Dinner in the Shen House',
@@ -817,6 +828,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 22,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p22_the-list-grows_1796174716.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'The List Grows',
@@ -858,6 +870,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 23,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p23_the-guardian-at-the-edge_1796174716.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'The Guardian at the Edge',
@@ -899,6 +912,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 24,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p24_the-hall-keeper-at-night_1796174716.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'The Hall Keeper at Night',
@@ -934,6 +948,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 25,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p25_a-jiao-asks-about-the-clay_1796174716.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'A\'jiao Asks About the Clay',
@@ -975,6 +990,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 26,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p26_the-lane-hears-it_1796174767.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'The Lane Hears It',
@@ -1010,6 +1026,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 27,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p27_a-jiao-answers-to-the-wrong-name_1796174804.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'A\'jiao Answers to the Wrong Name',
@@ -1051,6 +1068,7 @@ export const VOL_01_PAGES = [
   },
   {
     pageNumber: 28,
+    referenceImage: 'stories/village-no-second-death/assets/images/village-no-second-death_vol01_p28_you-came-back_1796174767.jpg',
     chapterNumber: 1,
     chapterTitle: 'The Kitchen Remembers Another Life',
     title: 'You Came Back',

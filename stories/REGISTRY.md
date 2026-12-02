@@ -37,10 +37,10 @@ cross between stories.
 ## Stories
 
 ### seven-blades — The Seven Blades of Drunken Heaven (醉天七刃)
-- **Status:** live. Vols I–IV complete (32/32, 30/30, 30/30, 28/28);
-  Vol V 10/28 art-ready (9 eye-gated pages on VM + p28), Vol VI 1/28;
-  45 pages remain in the current run (Vol V 18 + Vol VI 27); Vols VII–X
-  scripted, not yet in generation. Verified 2026-12-01 ~17:15 PST.
+- **Status:** live. Vols I–VI complete (32/32, 30/30, 30/30, 28/28, 28/28,
+  28/28); 180/288 illustrated, all on the Mac (verified 2026-12-01
+  ~18:21 PST). Vols VII–X scripted, 1/28 each, out of scope for the
+  current run.
 - **Location (legacy):** `src/data/bible.ts` + `src/data/volumes/vol01–10.ts`
   + `src/assets/images/`. This is the original layout, predating the
   split. It stays wired where it is while the Vols III–VI run finishes —
@@ -53,9 +53,8 @@ cross between stories.
   `App.tsx`). Do not move it during an active generation run.
 
 ### ashen-throne — The Ashen Throne (灰烬王座 Huījìn Wángzuò)
-- **Status:** COMPLETE ON VM — 280/280 illustrated, eye-gated,
-  incorporated (verified 2026-12-01). Mac sync in progress (Vol I
-  28/28 on Mac; Vols II–X being completed by the sync).
+- **Status:** COMPLETE — 280/280 illustrated, eye-gated, incorporated
+  (verified 2026-12-01). Synced to the Mac 2026-12-01 17:22 PST.
 - **Location:** `stories/ashen-throne/` — `BIBLE.md`, `volumes/`,
   `sheets/`, `assets/images/`. First story built natively in the split
   structure.
@@ -68,10 +67,9 @@ cross between stories.
   post-apocalyptic cyberpunk, no laser firefights, no Western fantasy).
 
 ### little-menagerie — The Little Menagerie (百鬼匣 Bǎi Guǐ Xiá — The Hundred-Ghost Cabinet)
-- **Status:** bible written 2026-12-01; 5 vols × 28 pp = 140 pages
-  scripted (verified 140/140). 68/140 illustrated on VM (Vols I–II
-  28/28, Vol III 12/28, Vols IV–V 0/28); production coordinator still
-  running. Verified 2026-12-01 ~17:15 PST.
+- **Status:** COMPLETE ON VM — 140/140 illustrated, eye-gated,
+  incorporated (verified 2026-12-01 ~18:54 PST). Mac sync in progress
+  (delta sync 2026-12-01 ~20:10 PST).
 - **Location:** `stories/little-menagerie/` — `BIBLE.md`, `volumes/`,
   `sheets/`, `assets/images/`. Third story built natively in the split
   structure.
@@ -93,9 +91,9 @@ cross between stories.
   NOT Xiao Bai (one tail, chipped ear).
 
 ### last-red-lantern — The Brothel at the End of the World (末世红灯 Mòshì Hóngdēng — The Last Red Lantern)
-- **Status:** bible written 2026-12-01 (837 lines); 5 vols × 28 pp = 140
-  pages scripted (vol01–05.ts, verified 140/140, sequential, no
-  referenceImage fields yet). 0/140 illustrated. Stage 0 studies next.
+- **Status:** 5 vols × 28 pp = 140 pages scripted (verified 140/140).
+  Production running since 2026-12-01 19:45 PST; 138/140 wired as of
+  20:22 PST snapshot (in progress; only vol04 p13 and vol05 p11 unwired).
 - **Location:** `stories/last-red-lantern/` — `BIBLE.md`, `volumes/`,
   `sheets/`, `assets/images/`. Fourth story built natively in the split
   structure; story 2 of the five brothel stories.
@@ -113,12 +111,8 @@ cross between stories.
   in silk/bronze/jade/porcelain/bone/lacquer/brass/iron).
 
 ### thousand-dead-sword — The Thousand-Dead Sword (千死剑 Qiān Sǐ Jiàn)
-- **Status:** bible written 2026-12-01 (1,016 lines); 5 vols × 28 pp =
-  140 pages scripted (vol01–05.ts, verified 140/140, sequential, no
-  referenceImage fields yet). 140/140 wired on VM (all vols 28/28, all
-  referenced files present on disk, verified 2026-12-01 ~17:15 PST);
-  production coordinator still running — its final report must confirm
-  eye-gating before this story is called complete.
+- **Status:** COMPLETE — 140/140 wired on VM, eye-gated (verified
+  2026-12-01 ~17:39 PST). Synced to the Mac 2026-12-01 17:22 PST.
 - **Location:** `stories/thousand-dead-sword/` — `BIBLE.md`, `volumes/`,
   `sheets/`, `assets/images/`. Sixth story built natively in the split
   structure.
@@ -140,9 +134,9 @@ cross between stories.
   chosen-one destiny, no glowing blades).
 
 ### village-no-second-death — The Village Where Nobody Is Allowed to Die Twice (不许死两次的村子)
-- **Status:** bible written 2026-12-01 (828 lines); 5 vols × 28 pp =
-  140 pages scripted (vol01–05.ts, verified 140/140, sequential, no
-  referenceImage fields yet). 0/140 illustrated. Stage 0 studies next.
+- **Status:** COMPLETE ON VM — 140/140 illustrated, eye-gated,
+  incorporated (verified 2026-12-01 ~17:39 PST). Mac sync in progress
+  (delta sync 2026-12-01 ~20:10 PST).
 - **Location:** `stories/village-no-second-death/` — `BIBLE.md`,
   `volumes/`, `sheets/`, `assets/images/`. Seventh story built natively
   in the split structure.
@@ -168,11 +162,10 @@ cross between stories.
   Qi-clockwork creatures.
 
 ### last-monster-makers — The Last Monster Makers (Los Últimos Creadores de Monstruos)
-- **Status:** bible written 2026-12-01 (932 lines, in Spanish); 5 vols
-  × 28 pp = 140 pages scripted (vol01–05.ts, verified 140/140,
-  sequential, no referenceImage fields yet). 0/140 illustrated.
-  Stage 0 studies next. Built under the no-approval skill update:
-  run straight through, no Gate A.
+- **Status:** 5 vols × 28 pp = 140 pages scripted (verified 140/140,
+  in Spanish). Production running since 2026-12-01 19:45 PST; 136/140
+  wired as of 20:21 PST snapshot (in progress; vol05 24/28). Built under the
+  no-approval skill update: run straight through, no Gate A.
 - **Location:** `stories/last-monster-makers/` — `BIBLE.md`, `volumes/`,
   `sheets/`, `assets/images/`. Fifth story built natively in the split
   structure.
@@ -201,11 +194,10 @@ cross between stories.
   Xolotlito NEVER becomes a weapon, NEVER fights, NEVER is owned).
 
 ### library-borrowed-lives — The Library of Borrowed Lives (La Biblioteca de las Vidas Prestadas)
-- **Status:** bible written 2026-12-01 (1,178 lines, in Spanish); 5 vols
-  × 28 pp = 140 pages scripted (vol01–05.ts, verified 140/140,
-  sequential, no referenceImage fields yet). 0/140 illustrated.
-  Stage 0 studies next. Built under the no-approval skill update:
-  run straight through, no Gate A.
+- **Status:** 5 vols × 28 pp = 140 pages scripted (verified 140/140,
+  in Spanish). Production running since 2026-12-01 19:45 PST; 140/140
+  wired as of 20:20 PST snapshot (complete on VM). Built under the
+  no-approval skill update: run straight through, no Gate A.
 - **Location:** `stories/library-borrowed-lives/` — `BIBLE.md`,
   `volumes/`, `sheets/`, `assets/images/`. Eighth story in the
   registry.
