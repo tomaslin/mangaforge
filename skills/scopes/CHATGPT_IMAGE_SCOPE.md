@@ -1,31 +1,60 @@
 ---
 name: chatgpt-image-scope
 scope: CHATGPT
-description: Hardened zero-barrier safeguards for OpenAI GPT-Image (gpt-image-1 / gpt-image-1.5)—crushing waxy plastic skin, yellow-orange sepia wash, CalArts cartoon roundness, multi-panel collage collapse, duplicate speech bubbles, and moderation stalls.
+description: Safeguards for OpenAI gpt-image models: structured prompts, indexed multi-image inputs, exact text in quotes, explicit exclusions, targeted edits, quality and size choices, and surface-specific limits.
 ---
 
-# Image Scope: CHATGPT (GPT-Image-1 / 1.5 Direct Orchestration)
+# Scope: CHATGPT (OpenAI gpt-image family)
 
-OpenAI `gpt-image-1` and `gpt-image-1.5` route prompts through an internal semantic planner with four infamous "AI slop" defaults: **airbrushed plastic skin**, **perpetual orange/sepia tint wash**, **soft CalArts/Pixar curvature**, and **multi-panel collage collapse with duplicated text bubbles**. Override all four literally in the opening lines of a single pass.
+OpenAI's current docs describe the gpt-image line as strong at multi-panel and structured compositions, text rendering, style control and targeted edits; they recommend the latest generation over gpt-image-1/1.5 for new work and tell you to test model-specific settings rather than copying old ones. **Verify the current model name, sizes and quality options in the docs.** Older failure folklore (orange wash, waxy skin, collage collapse, duplicate bubbles) was reported on earlier models; treat it as a hypothesis and run the calibration page.
 
----
+## 1. Prompt structure (per the docs' fundamentals)
 
-## Diagnosed System Flaws & Top-Loaded Literal Overrides
+Use a clear order: scene/background → subject → key details → constraints, in short labeled lines or paragraphs. Put literal text in quotes. State exclusions plainly ("no watermark, no extra text, no logos"). For edits say "change only X" and list what to preserve.
 
-### 1. "Plastic Skin" & CalArts Rubber-Hose Smoothing
-- **Flaw:** Left unrestrained, GPT-Image turns dark seinen ink dramas into smooth, porcelain-skinned, rounded webtoon slop.
-- **Top-Loaded Guard (Lines 1–2):**
-  > *"RENDER ONE STANDALONE GRAPHIC SEINEN × HEAVY METAL COMIC PAGE—NO COLLAGE, ZERO AIRBRUSHED PLASTIC SKIN, ZERO ROUNDED CALARTS CARTOON SMOOTHNESS. Inject tactile analog micro-texture: visible paper tooth, Alberto Breccia dry-brush ink hatch lines across cheekbones, stray rain-wet hair wisps, coarse boiled-wool fabric weave, and crisp angular silhouettes."*
+## 2. Inputs
 
-### 2. The "Orange / Sepia Filter" Wash Trap
-- **Flaw:** Prompting `"warm amber sconce"` or `"golden hour"` triggers GPT-Image's notorious muddy yellow-orange global tint across faces, whites of eyes, and speech bubbles.
-- **Guard (Explicit Color Separation):** Lock cool shadows and neutral paper whites literally:
-  > *"STRICT COLOR SEPARATION — NO UNIFORM ORANGE OR SEPIA FILTER WASH: Keep speech bubbles crisp paper white; push ALL shadow cores to cool deep indigo-plum (#1B0D26) or peacock teal, isolating molten marigold/crimson ONLY as razor 10% rim highlights and wet bounce streaks."*
+- **Reference by index and role:** "Image 1: model sheet of INES (face, hair, build, costume only). Image 2: style plate (color and line only). Apply Image 1's character in the new scene; do not copy poses or layouts."
+- Up to several images; keep to the ones that matter.
 
-### 3. Collage Collapse & Cross-Panel Prop/Face Mutation
-- **Flaw:** Vague layout terms yield floating scrapbooks with inconsistent clothing and disappearing props.
-- **Guard:** Declare explicit page bounds (`"Crisp dark outer gutters separating exact 3 horizontal panoramic tiers top-to-bottom"`), repeat the **short character + held-prop anchor** inside every panel line (`"Jude (tousled dark hair, ink-stained left thumb holding skewered olive pick)"`), and specify exact **Screen Left / Screen Right** positions.
+## 3. Text
 
-### 4. Duplicate Bubbles & Safe Dynamic Choreography
-- **Bubble Hygiene:** GPT-Image duplicates text when bubbles exceed 12 words or lack spatial homes. Clamp to `≤ 10–12 words` per balloon, max `2 bubbles/panel`, placed inside `"calm upper shadow sky"`, explicitly stating `"render each quoted line ONCE only—no echoed bubbles or stray background signs"`.
-- **Safe Kinetic Phrasing:** Keep urgent physical action clothed, cinematic, and unambiguously consensual (`"grabbing coat lapels face-to-face under pouring rain, wet wool billowing across gutter"`) so zero classifier hiccups interrupt visual display.
+- Exact lines in quotes; say "render exactly, character for character"; spell tricky names letter by letter.
+- Use medium or high quality for small text, dense or multiple fonts.
+- Keep to 1-2 short balloons per panel. For print, prefer composite lettering.
+- Always verify; a single typo is a Critical defect.
+
+## 4. Layout
+
+- Name the grid in plain words and geometry: "Three horizontal tiers: top wide panel, middle two panels side by side, bottom wide panel; thin dark gutters; each panel its own scene." Give the archetype's panel list.
+- For complex or irregular layouts use composite mode.
+- Choose the size closest to the page ratio (check supported sizes); crop to trim.
+
+## 5. Countering default looks (positive + explicit)
+
+- Surface: "visible paper grain, dry-brush line with uneven pressure, skin with pores and small blemishes, wool weave, scuffed metal".
+- Light: name the source and the shadow hue: "warm tungsten lamp key, cool blue-violet shadow side; speech balloons clean paper white".
+- Variation: describe cast with age, build and asymmetry; avoid "beautiful"/"perfect".
+- Exclude gloss: "no airbrushed skin, no glossy plastic highlights, no uniform color filter" (this model class takes explicit exclusions).
+
+## 6. Safety and moderation
+
+Keep violence cinematic and age-unambiguous; avoid real names and franchise elements; if a prompt is refused, rephrase the beat (aftermath instead of act), not the safety line.
+
+## 7. Repairs
+
+Use targeted edit prompts (Defect Triage pattern); supply a mask or markup overlay where the API supports it. If part of an image must remain pixel-identical, composite the approved edit into the original.
+
+## 8. Prompt shell
+
+```
+Create a [panel/page] for a comic. Size/ratio: ...
+STYLE: <one-sentence rule>
+PALETTE & LIGHT: ...
+IMAGES: Image 1 ... Image 2 ...
+CHARACTERS: <anchors; screen positions>
+ACTION: ...
+SETTING: ...
+TEXT: <strategy A: none; calm zone | B: "exact line">
+CONSTRAINTS: no watermark, no extra text, no logos, no uniform color filter, no airbrushed skin.
+```

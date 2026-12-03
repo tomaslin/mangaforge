@@ -1,32 +1,40 @@
 ---
 name: muse-scope
 scope: MUSE
-description: Real-time zero-barrier multi-agent comic orchestration (MUSE)—deterministic O(1) continuity envelopes, Single-Variable-Per-Panel law, Action Vector & Prop Handoff tracking, and non-blocking visual streaming without bureaucratic critic loops.
+description: Forward-streaming multi-agent orchestration for comics (MUSE): continuity state envelope, single-job panels, ledgers carried across cuts, bounded review, and non-blocking display.
 ---
 
-# Image Scope: MUSE (Real-Time Zero-Barrier Orchestration)
+# Scope: MUSE (orchestrated pipeline)
 
-Traditional multi-agent pipelines waste minutes pinging between Writer → Director → Critic → Rejection Retry, killing creative flow and starving real-time visual preview. **MUSE replaces blocking rejection loops with a deterministic forward-streaming state envelope** that locks visual continuity *before* pixel synthesis begins.
+Writer → director → artist handoffs lose state and stall on critic loops. The aim is **forward streaming with a state envelope** and a **bounded** review, not an unbounded critic loop and not zero review.
 
----
+## 1. State envelope (carried with every panel request)
 
-## Diagnosed Orchestration Flaws & Forward-Streaming Fixes
+```
+act: <n> -> palette chord + shadow hue + accent
+page/panel: <id> -> costume wear stage, active props (id, owner, hand, state)
+location: <id> -> layout, compass, light source, hook
+axis: <A screen-left, B screen-right>; travel vector: <e.g. left-to-right>
+reading mode: LTR | RTL | scroll
+render mode: native | composite
+refs: <model sheets/location sheets with roles>
+```
+Missing fields are **inherited from the ledgers**, never invented. If a ledger is missing, create it, log it, continue.
 
-### 1. Flaw: Bureaucratic Critic Ping-Pong & Missing-Field Stalls
-- **Guard — Silent O(1) Continuity Envelope:** Generation NEVER blocks when a script omits optional fields. Missing fields compile cleanly from series state:
-  - `actNumber` → **70/20/10 Gamut Mask + Zero-Grey Shadow Hue + Color Hold Tint**
-  - `pageNumber` → **Costume Wear State** (dry wool → humid flush → monsoon soaked → inside-out collar + lipstick smudge) + **Active Held Props**
-  - `locationId` → **Top-Down Spatial Maquette + 180° Camera Axis + Bespoke Visual Hook**
+## 2. Single-job panels
 
-### 2. Flaw: Overloaded Multi-Action Panels ("AI Soup")
-- **Flaw:** Orchestrators often ask a single panel to perform 3 actions, introduce 2 rooms, deliver 4 speech bubbles, and switch weapons—producing tangled anatomy and crossed tails.
-- **Guard — Single-Variable-Per-Panel Law:** Every panel changes **one primary dramatic beat** (either *Action Keyframe*, *Prop Handoff*, *Lens Reveal*, or *Spoken Pivot*) while holding spatial orientation (`screenLeft/screenRight`), lighting gamut, and costume wear steady.
+Each panel changes one primary thing (action, reveal, reaction, handoff, line). If the Director agent proposes more, split the panel.
 
-### 3. Flaw: Broken Action Vectors & Teleporting Weapons/Props Across Cuts
-- **Guard — Action Vector & Prop Handoff Chain:** Carry explicit directional state across gutters:
-  - `actionVector`: Track continuous motion (`L→R lunge`, `FG→BG stair climb`, `High→Low drop`) so the next panel connects physically rather than reversing screen direction accidentally.
-  - `propLedger`: Serialize `[Prop: signature + owner + hand (L/R/holstered/table)]` cleanly into each frame prompt so objects never vanish or mirror hands.
+## 3. Bounded review
 
-### 4. Real-Time Anti-Duplicate Dialogue & Instant Display
-- Run a sub-millisecond deterministic pre-compile sanitizer (`dedupePageDialogue`, cap `≤ 2 bubbles/panel`, strip `Speaker:` prefixes, reserve clean sky zones) BEFORE invoking the renderer.
-- Stream rendered pages straight to atomic disk files (`<pageId>.<ext>?v=<timestamp>`) and surface immediately in Viewer/Designer galleries—keeping vision/craft diagnostics strictly **advisory and optional**.
+- Review agent runs the self-check (SKILL.md section 6) once per candidate.
+- Maximum repairs per panel = tier budget. Critical defects trigger repair; Major only if cheap.
+- The review is advisory for display: artwork is always shown with a defect note; the user may ask for more passes.
+
+## 4. Handoff contract
+
+Writer outputs `beats` and `lines.json`; Director outputs `shot list` and `layout.json` (archetype IDs); Artist outputs panel images + prompts; Letterer outputs balloons (script) and `lines.json` is not modified; Packager outputs PDF/CBZ and cover set. Each agent reads, never rewrites, the previous agent's file except by logged change request.
+
+## 5. Streaming and files
+
+Write outputs atomically (`pNN.png` then update the manifest) and surface pages as they finish. Keep a manifest with page → file → version → defect notes.

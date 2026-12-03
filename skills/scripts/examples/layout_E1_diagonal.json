@@ -1,0 +1,1 @@
+{"page": 4, "reading": "LTR", "panels": [{"img": "p03_2.png", "poly": [[0, 0], [100, 0], [100, 48], [0, 62]]}, {"img": "p03_3.png", "poly": [[0, 64], [100, 50], [100, 100], [0, 100]]}], "lines": [{"panel": 1, "type": "speech", "text": "Wait.", "anchor": [10, 10], "tail": [30, 60]}]}

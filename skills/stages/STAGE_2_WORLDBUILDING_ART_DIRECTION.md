@@ -1,38 +1,50 @@
 ---
 name: stage-2-worldbuilding-and-art-direction
 stage: 2
-description: Audited vivid color & texture direction—zero-grey colored shadows, 70/20/10 saturation + 3-4 hue Gamut Masking, Color Holds, rim & bounce light, Graphic Color Swaps, Neo-Andean/Seinen/Heavy Metal DNA, plus anti-plastic-skin and anti-orange-wash guards.
+description: Derives a project-specific art direction from the idea - style DNA described as visual qualities, palette logic, colored-shadow and texture strategy, location bible - and defeats default AI looks (plastic skin, global color cast, generic rooms) without imposing one house style.
 ---
 
-# Stage 2: Vivid Color Systems, Texture Contrast & Anti-Slop Art Direction
+# Stage 2: World, Palette & Art Direction (derived from the idea)
 
-AI image defaults collapse along three predictable ruts: **(1) desaturated grey-shaded drywall rooms**, **(2) waxy airbrushed "plastic skin" anime/CalArts smoothness**, and **(3) muddy warm orange/sepia global filter washes**. Break all three through strict chromatic architecture.
+The old version prescribed ONE look for every comic: a fixed stack of named artists plus a Neo-Andean / neon-noir palette, "zero grey" everywhere, "ban CalArts" everywhere. That protects against one failure and creates another: every book looks like the same book. Art direction here is a decision made per project, and the anti-slop work is in the specifics.
 
----
+## 1. Style DNA: choose, describe, limit
 
-## 1. Zero-Grey Colored Shadows (Never Shade With Black or Grey)
-Reject flat "local color" (`peach skin + grey shadow`, `beige wall + dark grey corner`):
-- **Warm Light Sources** (marigold lantern, sodium streetlamp, fire-door spill, sparks) → cast **cool deep indigo, cobalt slate, dark aubergine, or peacock teal shadows**.
-- **Cool Light Sources** (moonlight, humid viridian neon, overcast rain, cyan HUD) → cast **warm burgundy, roasted umber, or deep plum-violet shadows**.
-- **Neutralize Global Orange/Sepia Wash:** Keep paper speech balloons **clean crisp white** and shadow masses **cool indigo/plum** so warm highlights explode strictly at the **10% jewel tier** rather than staining the whole page murky orange.
+1. Pick **at most three** influences that fit the premise, tone and setting. Mix across eras, media or places (a woodcut tradition + a 1970s pulp cover palette + a regional textile geometry), not three variants of the same school.
+2. **Write each as visual qualities, not names.** Image engines respond to qualities; names collapse toward the most-copied look, may be refused, and raise the IP issues in SKILL.md section 8. Example: not "like [artist]" but "scratchy dry-brush contour line, heavy spotted blacks, flat saturated color planes, off-register print offset".
+3. Write the **one-sentence style rule** the whole book obeys (e.g. "Flat color planes with one wet-edge watercolor bleed per page; faces drawn with 6 or fewer lines").
+4. Record in the Production Sheet. Do not change mid-book except at a planned act change.
 
----
+**Style fit check:** would this style still look right if the story were swapped for a different genre? If yes, the style is not specific to this idea; tighten it.
 
-## 2. The 70 / 20 / 10 Rule, Gamut Masking & Color Holds
-- **70% Atmospheric Ground:** Cohesive dark or restrained midtone foundation giving the eye restful silhouette clarity.
-- **20% Supporting Complementary Structure:** Background brick, stepped brass, fog, and masonry with **Color Hold linework** (background contour lines tinted dusty rose, misty teal, or pale violet instead of harsh uniform black ink so foreground figures pop cleanly in 3D depth).
-- **10% Hyper-Saturated Jewel Strike:** Electric *aguayo* cerise, blazing marigold saffron, emerald bottle glass, or razor cyan HUD pings.
-- **Gamut Masking:** Lock each scene to an intentional **3–4 color chord**; snap abruptly to a new chord across emotional turns.
+## 2. Palette logic (keep the strong parts, drop the dogma)
 
----
+Keep as tools, not laws:
 
-## 3. Rim Light, Puddle Bounce & Texture Contrast (Defeating Plastic AI Skin)
-- **Rim + Colored Bounce ("Juice"):** Carve hair and coats free with razor backlights, and reflect floor/puddle/neon hues upward across wet cheekbones, knuckles, and coat lapels.
-- **Anti-Plastic Surface Grit:** Never leave skin, wool, or walls sterilely airbrushed. Combine **Alberto Breccia dry-brush charcoal ink grain**, **Carlos Nine textured watercolor bleeds**, **halftone micro-stipple**, damp wool weave, rain droplets clinging to skin, and stray ink hatch lines on cheekbones.
+- **Colored shadows.** Shadows that carry a hue opposite to the key light's temperature read richer than neutral grey. Default to this for full-color work; neutral or black shadows are correct for ink/B&W styles, for impact frames, and for deliberate austerity. (The old absolute "zero grey/black" banned the chiaroscuro it also praised.)
+- **Dominant / support / accent (about 70/20/10).** A readability heuristic: one dominant ground, one supporting hue family, a small accent that marks what matters (the object at the center is a good accent). Adjust the numbers freely; keep the idea of ONE accent.
+- **Gamut masking:** limit each act to 3-4 hues; change the chord at emotional turns. Choose hues from the setting's real materials (the dyes, painted metal, soil, signage of this place), not from a "cinematic" default.
+- **Graphic color swap:** for a shock beat, drop to a flat single-color field or an inverted black/white impact frame for one or two panels, then return. Use at most once per ~8 pages or it stops working.
+- **Avoid by default** (unless chosen on purpose): teal-and-orange grade; uniform amber or sepia wash; glossy gradient "cinematic haze"; every scene backlit by rim light.
 
----
+Set a **palette seed** (5-7 named colors, optionally hex codes) per act in the color script. Engines that accept hex (e.g. FLUX.2) use them directly; others get color names tied to real objects ("persimmon, slate roof, sun-bleached cotton").
 
-## 4. Non-Western Cultural DNA & Graphic Color Swaps
-Fuse **Katsuhiro Otomo & Taiyo Matsumoto** architectural curves, ***Heavy Metal* / Moebius** cosmic wonder, **Freddy Mamani Neo-Andean** stepped Tiwanaku *Chakana* frets & *aguayo* textiles, **Wong Kar-wai** humid jade-crimson glass refraction, and **Gustav Klimt** metallic gold patternwork.
-- **Graphic Color Swaps:** On sudden betrayal, realization, or kiss recoil, drop literal room tones for 1–2 panels and blast solid **electric marigold, shock magenta, or raw woodcut ink void** behind razor silhouettes.
-- **Visual Hook Mandate:** Give every location a luminous architectural signature (*stepped brass Faraday dome*, *copper pipe abyss*, *rain-flooded rooftop neon mirror*)—zero empty drywall rooms.
+## 3. Texture & surface (anti-plastic)
+
+Plastic skin and airbrushed gloss come from underspecified surface. Specify, per project: paper or print grain (newsprint tooth, risograph misregistration, vellum, canvas), line behavior (uneven pressure, dry-brush, technical pen, brush-pen), and material cues on skin, cloth and metal (pores and stubble shine, wool pilling, patinated brass, chipped enamel). Add **one imperfection per image**: a stain, a repaired seam, an off-center eye, a scuff. Imperfection is the strongest tell of a seen world.
+
+## 4. Location bible (replace "No Boring Rooms" with specificity)
+
+For each of the 1-3 key locations, write: layout in 3 lines (compass-style: "door left, stairs rise right, window behind desk"), 5 specific objects (at least 2 that the model would not default to), materials and wear, light sources and their color, a sound and a smell (they bias the details), and one **visual hook** (a feature that identifies the place from a distance). Rooms are fine; **generic rooms** are not. Test: swap the location name; if the description still fits, rewrite.
+
+## 5. Cultural material: rules of use
+
+Using a culture's architecture, textiles, ritual or philosophy as flavor ("Neo-Andean cholets", "Tiwanaku frets", "mono no aware") is a risk of surface appropriation and of inaccuracy. Use only when the story is set in or about that world. When you do: name specific real objects and practices (not generic "tribal" patterns); keep proportions and function accurate (what is the building for, who built it, how is it used); prefer one deeply specific detail to five decorative ones; avoid sacred or restricted imagery as decoration. If unsure, choose a setting where the specifics are known.
+
+## 6. Gaps this stage closes
+
+- One mandatory style stack for every story (homogenizing); now derived per idea with a fit check.
+- Named living artists as prompt tokens; now qualities, with an IP note.
+- Contradictory "zero grey/black" absolutism; now a tool with stated exceptions.
+- No guard against cultural decoration; added rules of use.
+- No location bible or palette seed deliverables; added.

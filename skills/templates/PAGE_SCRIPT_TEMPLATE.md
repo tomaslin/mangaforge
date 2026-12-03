@@ -1,44 +1,70 @@
 ---
 name: page-script-template
-description: Audited single-pass Vivid Page Script Template—encoding Visual Hook, 70/20/10 Gamut, Zero-Grey Shadows, Peak Sakuga Keyframes, Action Vectors, Held Props (L/R), Tangent Guards, Balloon Sky Space, and Anti-Duplicate Dialogue Rules.
+description: Per-page script (YAML) with layout archetype, reading mode, per-panel telling moment, shot, props with hand and screen side, lettering, and render mode; maps directly to layout.json and lines.json for comic_compose.py.
 ---
 
-# Hardened Graphic Page Script Template (Idea → Visual Display)
+# Page Script Template
 
-Every field below compiles straight into single-pass prompts across `AISTUDIO`, `LOCAL MFLUX`, `MUSE`, and `CHATGPT`—carrying continuity silently with zero blocking pauses.
-
----
-
-## Page Chromatic, Spatial & Continuity Header
-- **Page ID & Act:** `<id>` · **Poster Hero / Spread Flag:** `<standard | 1-in-5-poster | spread-wide>`
-- **Bespoke Visual Hook (No Boring Rooms):** `<Luminous active setting hook>`
-- **70 / 20 / 10 Gamut & Zero-Grey Shadow Opposition:** `<70% Ground / 20% Color-Hold Support / 10% Jewel Strike>` · `<Light temp -> opposite Indigo/Plum/Burgundy shadow + puddle bounce>`
-- **Texture Contrast & Particles:** `<Breccia dry-brush + halftone grit + paper tooth + drifting rain/sparks/steam>`
-- **180° Screen Axis & Costume Wear Delta:** `<Actor L vs Actor R>` // `<Exact coat wetness, collar state, smudges>`
-- **Page Prop Continuity Carry-Over:** `<Exact immutable props active on this page + initial ownership>`
-
----
-
-## Panel-by-Panel Action & Dialogue Script
-*(Single-Variable-Per-Panel Law · Peak Keyframes Only · Max 2 Bubbles/Panel · Zero Echoed Dialogue)*
+Every field is optional except `page`, `archetype`, `mode` and each panel's `moment`, `shot`, `action`. Missing fields inherit from the ledgers (Stage 7). Left/right are SCREEN directions in the active reading mode unless marked "(char R)".
 
 ```yaml
-panelNumber: 1
-panelArchitecture: "<Diagonal Slash | Circular Macro Inset | Gutter-Spilling Bleed | Wide Monumental Tier>"
-lensAndAngle: "<Worm's-Eye | Bird's-Eye Drop | Otomo Fisheye | Macro Eye-Level>"
-keyPosePhase: "<anticipation (coiled wind-up) | action (apex impact) | aftermath (whiplash recoil) | stillness (Ma breath)>"
-actionVector: "<Directional flow across gutter: e.g. Surging Left-to-Right into alcove | Lunging Up-Right>"
-silhouetteAxis: "<Sweeping C-curve lean + coat flare carving black shape against marigold door spill>"
-tangentGuard: "<Fist/blade/glass overlaps lapel cleanly; 6 inches clear fog gap between head silhouette and border>"
-heldProps:
-  - "<Chipped martini glass — Mara LEFT hand, tilted 15 deg>"
-  - "<Skewered olive pick — Jude RIGHT hand (ink stain visible on left thumb), extended FG>"
-foregroundLayer: "<Out-of-focus brass lattice / velvet curtain tassel / diagonal rain streaks framing shot>"
-graphicModeOverride: "<normal | impact-frame-bw-woodcut | graphic-color-swap-marigold | graphic-color-swap-magenta>"
-visualDirection: "<Drawable physical behavior ONLY: exact posture, grip, rim light, colored bounce, texture grit>"
-balloonReserve: "<Calm dark upper-left sky kept open for crisp white bubble>"
-dialogue:
-  - speaker: "<Name>" # NEVER duplicate lines across panels or echo captions; <= 14 words; zero "Name:" prefix inside quotes
-    line: "<Crisp subtextual line>"
-sfx: "<Optional 3D perspective calligraphy SFX: CLACK / SKID! / KRAKK>"
+page: <n>
+archetype: <A1|B2|C1|...>        # references/LAYOUT_ARCHETYPES.md
+reading: <LTR|RTL|scroll>
+render_mode: <native|composite>
+job: <establish|talk|action|reveal|splash|quiet>
+act_palette: <act id from color script>
+location: <location id>
+axis: "A screen-left, B screen-right; travel: <direction>"
+page_turn: "<what the last panel leaves unresolved>"   # right-hand pages only
+specifics: ["<rung-3+ detail 1>", "<detail 2>", "<detail 3>"]   # required, >=3
+panels:
+  - n: 1
+    rect: [x, y, w, h]            # from archetype (percent)
+    ratio_to_render: "<w:h nearest supported>"
+    moment: <anticipation|apex|aftermath|held-look|detail|establishing|silence>
+    shot: "<scale> / <angle> / <why>"
+    characters:
+      - "<anchor string verbatim> (screen-left, facing right)"
+    action: "<drawable verb + eyeline>"
+    props:
+      - "<prop id: signature> - <who> <hand> (screen-<side>), state: <state>"
+      - "<other prop: out of frame>"
+    foreground: "<specific occluder from location bible>"
+    light: "<source, color> -> shadow hue <hue>"
+    balloon_zone: "<calm area, e.g. upper-left 20%>"
+    imperfection: "<one deliberate flaw/detail>"
+    lines:                         # lines.json source of truth
+      - {speaker: "<name>", text: "<<=14 words>", type: speech|thought|whisper|shout}
+      - {text: "<caption <=20 words, adds info>", type: caption}
+    sfx: "<1-3 words or none>"
+    graphic_mode: <normal|impact-frame|color-swap>
 ```
+
+## Checks before rendering a page
+
+- [ ] Panels use different moment types (max 3 in a row of one type)
+- [ ] At least one panel is detail/establishing/silence
+- [ ] At most 2 balloons per panel; no line repeated anywhere on the page
+- [ ] Props in every panel have hand + screen side or "out of frame"
+- [ ] Axis restated; reversal explained
+- [ ] `specifics` has 3 items; one is a recurring motif
+- [ ] Render mode chosen by the rule in Stage 5
+
+## `layout.json` (for the compose script)
+
+```json
+{
+  "page": 3, "archetype": "B2", "reading": "LTR",
+  "panels": [
+    {"img": "p03_1.png", "rect": [0,0,100,55], "bleed": false},
+    {"img": "p03_2.png", "rect": [0,57,49,43]},
+    {"img": "p03_3.png", "rect": [51,57,49,43]}
+  ],
+  "lines": [
+    {"panel": 1, "type": "caption", "text": "...", "anchor": [6, 4]},
+    {"panel": 2, "type": "speech", "text": "...", "anchor": [30, 20], "tail": [50, 70]}
+  ]
+}
+```
+Anchor and tail coordinates are percentages within the panel (origin top-left).

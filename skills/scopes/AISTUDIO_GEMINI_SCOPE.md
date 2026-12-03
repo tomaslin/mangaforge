@@ -1,38 +1,55 @@
 ---
 name: aistudio-gemini-scope
 scope: AISTUDIO
-description: Hardened single-pass safeguards for Google AI Studio / @google/genai Gemini native image models (gemini-3.1-flash-lite-image, gemini-nano-banana-2.1)—fixing reference pose-cloning, duplicate speech bubbles, prop/weapon teleportation, grey digital-anime drift, and aspect collapses.
+description: Safeguards for Google AI Studio / Gemini native image models ("Nano Banana" family): role-labeled reference images, text-first lettering, multi-character consistency, conversational edits and honest limits.
 ---
 
-# Image Scope: AISTUDIO (Gemini Image Direct Pipeline)
+# Scope: AISTUDIO (Gemini image models)
 
-Multimodal Gemini image models (`gemini-3.1-flash-lite-image`, `gemini-nano-banana-2.1`) excel at page-level sequential comprehension and typography—**yet left unguarded they fall into 5 predictable failure modes**: (1) pose-cloning attached reference plates, (2) spawning duplicate or echoed speech bubbles, (3) drifting held weapons/props across panels, (4) smoothing ink into flat digital anime with grey shadows, and (5) leaking speaker prefixes (`"Mara:"`) inside balloons.
+Gemini image models are multimodal and reason about the prompt before drawing. Documentation (Dec 2026) describes: up to 14 reference images per prompt (varies by surface/model), consistent characters when each is named and referenced, strong text rendering with listed limits (small text, spelling, fine detail), conversational editing, and a prompt-start-with-a-verb structure. **Confirm current model IDs in AI Studio; do not hardcode IDs from older docs.**
 
----
+## 1. Reference images: role labels (replaces the "max 2 images" limit)
 
-## Diagnosed System Flaws & Direct Single-Pass Guards
+Attach references and label each one:
 
-### 1. Reference Image Pose-Cloning Bug (Role-Labeled Attachment Fix)
-- **Flaw:** Attaching raw `inlineData` images without an explicit role instruction causes Gemini to trace the exact camera angle, seating pose, or panel framing of the reference plate instead of following the new page script!
-- **Guard:** Attach **max 2 mode-matched reference images** (`tech-on` or `tech-off`) AND precede them in `parts` with an explicit semantic fence:
-  > *"ATTACHED REFERENCE PLATES (STYLE, PALETTE & FACIAL/WARDROBE IDENTITY ANCHORS ONLY): Match the graphic seinen linework, Breccia ink chiaroscuro grain, Neo-Andean hue density, and Mara/Jude likenesses. STRICTLY IGNORE the reference plates' poses, panel grids, speech bubbles, and camera angles—render ONLY the new layout, choreography, props, and dialogue specified below."*
+> `Image 1: model sheet of INES. Use for face, hair, build, costume. Image 2: palette and linework plate. Use for color and mark-making only. Image 3: location sheet of the harbor kitchen. Use for architecture and materials. Do not copy the poses, layouts, camera angles or any text in the references. Render only the new panel described below.`
 
-### 2. Duplicate Speech Bubbles, Echo Text & Speaker-Prefix Leaks
-- **Flaw:** When multi-panel scripts include both narration and dialogue—or long lines—Gemini frequently hallucinates a **second duplicate balloon**, repeats the opening phrase inside another panel, prints `"Mara:"` inside the bubble, or renders stray gibberish wall text.
-- **Guard (Single-Occurrence Fencing + Negative Space):**
-  - Keep bubbles crisp (`≤ 14–18 words`, max **2 bubbles per panel**) and reserve calm upper shadow sky per panel (`Balloon Sky Space`).
-  - Wrap every spoken line identically:
-    `Speech bubble appearing ONCE in this panel pointing cleanly to <speaker> (NEVER print "<speaker>:" prefix, NEVER duplicate this bubble, NEVER echo words across panels): "<exact line>"`
-  - Add top-level typographic guard: `ZERO stray signs, watermarks, page banners, footers, or repeated dialogue echoes.`
+Rules: name every character the same way in the references and the prompt; one role per image; put the references first in `parts`; keep to the images that matter (3-6 is plenty; adding more can dilute). Start the instruction with a strong verb ("Draw...").
 
-### 3. Weapon, Prop & Costume Drift Across Panels
-- **Flaw:** Gemini treats Panel 1..4 independently when props aren't anchored inside the panel line—turning a silver mug into glass, swapping a blade from right hand to left, or erasing Mara's wet rain coat half-way down the page.
-- **Guard:** Inject `[PROP_AND_WEAPON_PERMANENCE]` + `[COSTUME_CONTINUITY]` at page level AND echo **Hand Ownership + Prop State** inside action panels (`"right ink-stained fingers gripping chipped brass lantern"`, `"unbuttoned collar flipped inside-out"`).
+## 2. Text: text-first workflow
 
-### 4. Defeating Gemini's "Clean Digital Anime / Flat Grey" Default
-- **Guard:** Separate **Flats / Color Holds** from **Colored Light / Shadows** explicitly:
-  - *Line & Texture:* Graphic seinen ink (Otomo/Matsumoto) + Alberto Breccia dry-brush scrape + Carlos Nine watercolor grain + Freddy Mamani Neo-Andean geometric latticework.
-  - *Zero-Grey Shadow Rule:* Warm light → **deep indigo, plum, or peacock teal** shadows; cool light → **rich burgundy, umber, or violet** shadows. Add **70/20/10 saturation**, **tinted Color-Hold background ink**, **rim silhouettes**, and **colored puddle bounce glow**.
+Finalize the exact lines in conversation (or from `lines.json`), then ask for the image containing exactly those lines in quotes. Give font style in words ("clean hand-lettered comic caps"). Spell unusual words letter by letter. Limit: a few short balloons per image. The model "may occasionally misspell words or struggle with complex typography": always read back every word; use composite lettering for dense pages or print.
 
-### 5. Zero-Barrier Direct Display Protocol
-- Dispatch straight to `gemini-3.1-flash-lite-image` (standard) or `gemini-nano-banana-2.1` (`2K` master) with locked `imageConfig: { aspectRatio }` (`3:4` or `16:9`), gentle transient backoff only (`!msg.includes('limit: 0')`), and **zero automated verification gates hiding rendered artwork**. Optional vision audit remains strictly on-demand.
+## 3. Pages vs panels
+
+- Gemini handles page-level layouts better than small local models, but gutters and panel counts above 4-6 become unreliable. Use page-native for up to 4 panels or a splash; composite for more.
+- Set the aspect ratio in the image config to the closest supported ratio to the target (e.g. 3:4 or 2:3; confirm what is offered), then crop to trim.
+- Request 1K for drafts, 2K or 4K for showpiece pages if the model offers them.
+
+## 4. Consistency and edits
+
+- Use conversational edits for repairs: "Change only the left hand so it holds the ledger; keep everything else identical."
+- For a multi-image story, upload one reference and ask for a sequence, but still check each frame.
+- Character consistency "may vary": verify against the model sheet.
+
+## 5. Prompt shell
+
+```
+[Verb] a single comic panel/page, aspect [ratio].
+STYLE RULE: <one sentence from Stage 2>
+PALETTE & LIGHT: <named colors; key light and shadow hue>
+REFERENCES: <role-labeled list>
+CHARACTERS: <anchor strings, screen positions>
+ACTION: <telling moment, drawable verb, eyeline, props with hand+screen side>
+SETTING: <visual hook + 2-3 specific objects>
+LETTERING: <strategy A: text-free calm zone upper-left | strategy B: exact lines in quotes>
+CONSTRAINTS: no watermark, no extra text, no logos.
+```
+
+## 6. Failure patterns to watch (hypotheses; run the calibration page)
+
+reference pose-cloning (mitigated by role labels); duplicate or phantom balloons when captions and dialogue coexist; prop/hand drift across separate panels; a flat clean-digital look unless texture words are given; misspellings in small text.
+
+## 7. Delivery
+
+Show every produced image. Retries are bounded by the tier; back off on transient rate limits only. Don't hide an image because it has a minor flaw: name it.

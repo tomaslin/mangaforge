@@ -1,55 +1,71 @@
 ---
 name: story-architecture-template
-description: Hardened graphic novel architecture blueprint—Kishotenketsu synthesis, 70/20/10 Color Script with zero-grey shadows, Weapon & Prop Permanence Ledger, Character Micro-Anchor Locks, Costume Degradation, and Spatial Maquettes.
+description: Production Sheet (the project's one-page cover sheet) plus series bible template - structure, color script, ledgers, location bible, motif plan. Fill from the idea; contains no pre-filled story content.
 ---
 
-# Hardened Story Architecture Blueprint (Idea → Visual Display)
+# Production Sheet & Story Architecture
 
-Lock story engine, visual grammar, chromatic palette, character locks, and **weapon/prop permanence** upfront so every generated page lands vivid and cohesive on the very first pass.
+Placeholders are in `<angle brackets>`. Nothing here is pre-filled from any prior project; if you see a concrete example, it is marked *(example)*.
 
----
+## 0. PRODUCTION SHEET (one page; shown to the user first)
 
-## 1. Non-Western Story Engine & Visual DNA Lock
-- **Title & Central Paradox:** `<Title>` // `<Value + Cause explored through physical friction>`
-- **Kishōtenketsu 4-Beat Spine (起承転結):**
-  - **Ki (Baseline):** `<Tactile everyday ritual>`
-  - **Shō (Deepening):** `<Rising sensory intimacy / friction>`
-  - **Ten (Perspective Turn):** `<Unexpected perceptual or spatial inversion reframing Ki & Shō>`
-  - **Ketsu (Harmonic Synthesis):** `<Open poetic resonance with Mono no aware>`
-- **Visual DNA Pillars:**
-  - *Line & Grit:* `<Otomo/Matsumoto/Murata kinetic seinen ink + Breccia chiaroscuro scrape + Carlos Nine watercolor grain>`
-  - *Architecture & Palette:* `<Freddy Mamani Neo-Andean Tiwanaku Cholets + Wong Kar-wai neon glass + Moebius/Heavy Metal scale>`
-  - *Anti-Slop Locks:* `<Zero grey shading, zero waxy plastic skin, zero global sepia wash, zero rounded CalArts tubing>`
+```
+TITLE (working): <title>                  FORMAT: <pages> + covers | <LTR/RTL/scroll> | <trim> | <color mode>
+PREMISE: <one sentence: who wants what, what stands in the way, what's odd>
+CONTROLLING IDEA: <X leads to Y because Z>
+TONE: <2-3 adjectives that conflict a little>     AUDIENCE/RATING: <named reader>
+SETTING ANCHOR: <real-grounded place+time + one non-default detail source>
+OBJECT AT THE CENTER: <physical recurring thing>
+CAST: <name - want - flaw - physical signature - speech habit> x1-4
+STYLE RULE: <one sentence>      STYLE DNA (<=3, as qualities): <a> + <b> + <c>
+PALETTE SEED: <5-7 named colors (+hex)>      ACCENT: <the one color that marks what matters>
+ANTI-DEFAULT LIST: 1.<>  2.<>  3.<>  4.<>  5.<>
+STRUCTURE: <kishotenketsu | three-act | mystery | jo-ha-kyu | episodic | single-image>  - why: <one line>
+ENGINE: <engine, calibration score>   TIER: <Draft|Standard|Showpiece>   LETTERING: <A|B|C>
+ASSUMPTIONS: <up to 6 lines>
+```
 
----
+## 1. Structure & page budget
 
-## 2. 70 / 20 / 10 Chromatic Color Script (Zero Grey Shadows)
+- **Structure beats** *(example for kishotenketsu)*: Ki `<introduce the situation without crisis>` / Shō `<develop it; deepen without large change>` / Ten `<unexpected development that changes the meaning>` / Ketsu `<reconcile pieces in the new light>`.
+- **Page budget table:** `page | job (establish/talk/action/reveal/splash/quiet) | archetype | beat | turn?`
+- **The turn:** page `<n>`; **the memorable image:** page `<n>`; **page-turn reveals:** `<odd pages ...>`.
 
-| Act / Pages | 70% Ground | 20% Harmony & Color-Hold Ink | 10% Jewel Strike | Shadow Hue (Zero Grey) | Visual Hook & Bounce Particles |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| `<Act I>` | `<Midnight indigo #0B132B>` | `<Viridian glass + misty teal holds>` | `<Electric cyan #38BDF8 / marigold>` | `<Deep violet-plum>` | `<Espresso steam, neon wet counter bounce>` |
-| `<Act II>` | `<Roasted plum #1B0D26>` | `<Oxblood & dusty rose ink holds>` | `<Aguayo cerise #EC4899 & saffron>` | `<Cool indigo-teal>` | `<Brass Cholet filigree, dust motes, olive sheen>` |
-| `<Act III>` | `<Sapphire storm #0E1A38>` | `<Terracotta brick + slate violet>` | `<Molten amber & neon magenta>` | `<Plum-burgundy>` | `<Backlit monsoon rain, rooftop puddle bounce>` |
-| `<Act IV>` | `<Twilight cobalt #101935>` | `<Misty lavender-turquoise holds>` | `<Diner vermilion-gold #F59E0B>` | `<Rich violet-indigo>` | `<Giant crosswalk puddle mirrors, exhaust steam>` |
+## 2. Style & Color Script (per act, from the setting)
 
----
+| Act / pages | Dominant | Support | Accent | Key light → shadow hue | Particles / weather | Notes |
+|---|---|---|---|---|---|---|
+| `<act 1 / p1-6>` | `<named color>` | `<>` | `<>` | `<source, temp> → <hue>` | `<>` | `<>` |
+| `<act 2 / ...>` | | | | | | |
 
-## 3. Character Micro-Anchors & Costume Wear Ledger
-- **Lead Character Immutable Locks:** `<Silhouette shape, exact haircut, ear/eye state, coat weave, permanent scars/ink stains, syntactic voice cadence>`
-- **Costume Progression Schedule:** `<P1–2 Dry pressed coat -> P3–10 Unbuttoned damp collar -> P11–16 Sleeves pushed up -> P17–25 Monsoon soaked -> P26–30 Inside-out collar + lipstick smear>`
+Rules: 3-4 hues per act; one accent; change the chord at the turn; avoid unplanned global casts.
 
----
+## 3. Characters (see CHARACTER_SHEET_TEMPLATE for the full sheet)
 
-## 4. Weapon, Key Object & Prop Permanence Ledger
-Never let critical props teleport, change hands, or transform shapes across panels:
+Per lead: one-line anchor (18-30 words), silhouette note, 5 signature behaviors, voice fingerprint (rhythm, tic, deflection, register).
 
-| Prop ID | Immutable Visual Signature | Introduction Page | Active Page Range | Physical State Arc |
-| :--- | :--- | :--- | :--- | :--- |
-| `<e.g. gin_martini>` | `<Conical stemmed glass, frosted mist, briny green olive on wooden pick>` | `P06` | `P06–P14` | `Full chilled -> 1 olive picked -> empty rim on table` |
-| `<e.g. blade_or_key>` | `<Heavy notched brass Faraday locker key #14 on scarred leather fob>` | `P02` | `P02, P26` | `Turned right hand -> cubby pocketed -> unlocked` |
+## 4. Costume wear ledger (from THIS story's events)
 
----
+`page range | character | state | cause on the page`.
 
-## 5. Top-Down Spatial Maquettes & 1-in-5 Poster Anchors
-- **Spatial Axis Map:** `<Location ID -> Compass flow (Wall Left / Exit Up-Right) -> 180-degree screen actor positions>`
-- **1-in-5 Poster & Impact Milestones:** Flag pages (`P03`, `P08`, `P15`, `P20`, `P24`, `P30`) for full-bleed Poster scale, *Impact Frames*, or *Graphic Color Swaps*.
+## 5. Prop & key-object ledger
+
+| Prop ID | Immutable signature (shape, material, color, wear, size vs hand) | Intro page | Active range | State arc | Owner by panel (hand + screen side) |
+|---|---|---|---|---|---|
+| `<id>` | `<>` | `<>` | `<>` | `<>` | `<>` |
+
+## 6. Location bible (1-3 locations)
+
+`ID | layout in 3 lines (compass) | 5 specific objects (2 non-default) | materials & wear | light sources & color | sound & smell | visual hook | axis map (A left / B right)`.
+
+## 7. Motif plan (tressage)
+
+`motif | appears on pages | meaning shift`.
+
+## 8. Cover set plan
+
+Cover type: `<iconic object | charged moment | portrait with wrongness | environment | typographic | ensemble>`; palette act: `<>`; logo concept: `<>`; tagline: `<>`; back-cover teaser (<=35 words): `<>`. Details in COVER_BRIEF_TEMPLATE.
+
+## 9. Slop Audit (fill at Stage 7)
+
+Scores 1-10 (0-2 each) and the three fixes chosen.
